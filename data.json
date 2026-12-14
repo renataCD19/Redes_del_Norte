@@ -1,12 +1,278 @@
 {
- "actualizado": "2026-12-12T21:56:44-06:00",
+ "actualizado": "2026-12-13T21:18:11-06:00",
  "fuentes": {
   "consultas": 67,
-  "ok": 67,
-  "fallidas": 0,
-  "detalle_fallos": []
+  "ok": 66,
+  "fallidas": 1,
+  "detalle_fallos": [
+   "https://news.google.com/rss/search?q=licitaci%C3%B3n+%28oficinas+OR+remodelaci%C3%B3n+OR+edificio%29 -> HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  ]
  },
  "noticias": [
+  {
+   "id": "nt-eb010cabd6dc",
+   "titulo": "Peso, con cuatro semanas a la baja frente al dólar",
+   "medio": "El Economista",
+   "categoria": "Economía y política económica",
+   "tema": "Tipo de cambio",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYW9tYzhFX3Bhem90QlBYOWp2bGNwZ0t2ZU9kQ1lmYVVPcmhUR3RMMUpBb3l1b0RibThMQUFXU3RjN1h1c3VUdUM5VFZTeVpabjlyYVZoQ3pib3ladWRHc3pMdFpWb1pKSDNTM2dZSVJEeENqaFR4OUM4ODRHdDNYX3pySm5YM2hVLVBJRVhzSUpraWVGVEE4SjJENENBQWdI0gGmAUFVX3lxTE9PSG1VaFNEQXBURnFZUlM3WGZKaW5IZGpPSzU1cnFUR3NJc2g3QkN3NzlwcV9TcHpjOFZKN3d5d3dyS0xBaFdXVWJ1dnNhckppM05OakRZb1FzcUZwandPSEtuS1Y1dHJ1WldfLURXdnBQRzRuY3B5WWhuemNaSW9IS2xoOUpkcjRtNlI2MFpmMjNJeVAtWkhYMm4ydENaNTg3dWpPYlE?oc=5",
+   "fecha": "2026-12-14T02:57:06+00:00",
+   "resumen": "",
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-f0520afb11cb",
+   "titulo": "El Comce niega que el crecimiento de las exportaciones evidencie sobrecapacidad industrial",
+   "medio": "El Economista",
+   "categoria": "Economía mexicana e internacional",
+   "tema": "Comercio exterior y aranceles",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMkNXX1Rvai1xUktLbjN5QTZiN3h5aldweThONnllaEg1c0RqYVhNSTd5dzl1UUt4ZGJ2NGRCNGluLWJkZGJPSHRubHpBbUdnZk5SQVRxQ0p5VFpZbEpYMExRT24tWS15TzVBb2lYTEtBa1Q3dUJRQjIwc3V1djBaNVpJUUpiUVl3Y0ZaWFhxMlFHXzZEUzVOVWhUa1NsSlFVS0oySFM4SXVnNDJkVF91NEJSVTZ6d3FKNTFGZm1feUNHT29SZkZDY2pfeTlyZ2NE0gHWAUFVX3lxTFB3cUVFZ1BpdWhXeWVvazRiVks1UDlwM1ZRV2J6eXk4T0pmUFpDTXZiWDdtNzllaXJuMW1kbnFlQXd2cHR3dkVoQWhidTBhT2o2Z2hLRWszZ3U0X1ZHZEhTdjF5ckxlRzN0WWgxTU4tS3Excnd2eGZTQkJSd3VjTHVDeXF3dEFnVF82UGQ3Z0U4c2hLZGN4M256YW5KSXpRaHBhdXdydEIzR0NMSEE3RmhpRmotVEY5OWpnRU1FX2x4YzhaVjFLZjdiZjh2OUQ1cmRNdmZhaHc?oc=5",
+   "fecha": "2026-12-14T02:55:32+00:00",
+   "resumen": "",
+   "impacto": "Cambia el costo de materiales importados y el ritmo de inversión industrial, con efecto en oficinas de plantas nuevas.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-5b6af6393d05",
+   "titulo": "CCE rechaza conclusiones de la Sección 301 y pide a EU excluir a México de nuevos aranceles",
+   "medio": "El Economista",
+   "categoria": "Economía mexicana e internacional",
+   "tema": "Comercio exterior y aranceles",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM29DR054bDlPZE1IZWVPMFV2S3ctckNXWHhXYkllT2FxR3BWWnkwTWo4bzl5WjJGbVF6RFM1TlQ1Y2M0TllucjRQRnhYNEZuUnhHdmdHbmNmOG9BTWo5dlQ1Y2JodWtnVThDc2ozSFBkNzNXbVRoRlNqWVJNZjlfZXNlNGVQYXhKT0hRWklMVzZNTzFRZWcyWUpTWlBjU3Y2MUhibEE3enRFVDdsTzNmcV9sQ1RScGoyWUdUVDVTMHhoSGtxSWZKREVUR0JQUTh5SVFaWNIB2gFBVV95cUxNYmUyc2ZVRGhPcnhEanZoOWN5WWpyV3B5TGJud2FuZlJ0bEZ4N1ZwZmdxMkg2N1lVdFFwbXBkN0wwMUo1dUVGTzBCc1RHLXFZZWNLOUt0VkZMQXlyemxfbVdUSS1EZS11cHp5VFljMUhNTXBCMWNKV3RUZnN4ZElVbS1fVEFzdVVYTXRwSVZJT0ZscmQtMW1sNzUwRUkwZ3dmTzNsOHJSUks5dm9XN19EMTlQZVA5UklGeElyUHNPNGZiRmpXOFV1NDRWcjNuN3F1SERySmlRMjJrQQ?oc=5",
+   "fecha": "2026-12-14T01:17:52+00:00",
+   "resumen": "",
+   "impacto": "Cambia el costo de materiales importados y el ritmo de inversión industrial, con efecto en oficinas de plantas nuevas.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-b78d7efea71f",
+   "titulo": "¿México puede perder el grado de inversión en 2027? Esto dicen expertos",
+   "medio": "El Financiero",
+   "categoria": "Empresas y grandes negocios",
+   "tema": "Nearshoring e inversión",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeXJ5cnZDMFRRSXhVUDlZQkhTa1h4bzgxTy01bGs3RlRQZ1E2alFjWk8yLTZHRXloYlljZEpKRUw4Si1yUDZydVhDRVhTa3hrZFN4dV9UTU9uU2ltMDlLMm15aVFwYW9LNTdPSXFUdGlfTzNkN2FZankwQ1c0Z3hMaWJhbDZobzhIS3BpUHMySHczcWpjdW5oX0Q5aXBENEV5Wk1TTnRKdWFvQkw2OWhnOUlFLUZuNWtkdlEtU2RkTQ?oc=5",
+   "fecha": "2026-12-14T00:02:00+00:00",
+   "resumen": "",
+   "impacto": "Señal de empresas que llegan o crecen en el norte: futuras oficinas y sedes que necesitarán diseño corporativo.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-5fc8c2271dbe",
+   "titulo": "Medina Mora seguirá al frente del CCE con el reto de recuperar la inversión y preservar el libre comercio",
+   "medio": "El Economista",
+   "categoria": "Empresas y grandes negocios",
+   "tema": "Nearshoring e inversión",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ0VWWkF2TVNaNnZVSTdXLUZIaWlqOGxsQlF4dFVWWjgzYWQwYXV6b1VSVkhmQWVybkdadnpTaGU0eHVPSEtpX0sxT0k2WkVTcTFrM3dVSFM2anA3d2FxaWVLbnd4ZnZUQ004T1pjY3ZDM0REYlFUd0puUFJSd0xkSEpvZ1g0R2lkM0JDU05fQXBpMXB5WnFZbGNYVGRQajZSUkV2YTRTZ1JBN0lXN09jSDNMYnU5WW5vUHl4cDQzTXNYSllkYlBJSlEwWEZPT2RjenNTRDRyeHF6d9IB3wFBVV95cUxNYVhTRmtRWmtoTnVEanZhQWxXT01BdldxamRuRmJXQ01XamhtRjhycVlac0d1VlRBeF9YcWpxaHVxSWpKN0tLZ2VJT2U2TWdydEVjeXVNdGR4ZDdkaWExc3hFVFNmbmZjVUtmRUNLYTJOVGNSZ0o2bE1KT1NadnVFSGlZWDZiOWF4NHRjS3hfSTZnMVR6REgwQ1hJaGg5SlNiRjZNamx0NHRMMFNXbm1pa3hMOHVZLTE3UGROZWtUNVF2ZXFZcEplQi1ScEZzckw4d0pqcjdaZWk2VjhUTlFV?oc=5",
+   "fecha": "2026-12-13T23:38:09+00:00",
+   "resumen": "",
+   "impacto": "Señal de empresas que llegan o crecen en el norte: futuras oficinas y sedes que necesitarán diseño corporativo.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-c98c286a09e8",
+   "titulo": "Geely redefine su estrategia en México ante los aranceles a los autos chinos",
+   "medio": "El Economista",
+   "categoria": "Economía mexicana e internacional",
+   "tema": "Comercio exterior y aranceles",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQlU3QXZDaWZ2RU96Zml5TGk2QkFOQW1jQ2pveEhzUlZaQUZlcnhkTHppSXlYeUZSOWFINXlvbTFpMXVrSTJHdndTdjlWQlBJNmJhSDdoaGlWY0JwMV9TWVRkbmY0WUpyWGdkbFVJVzA5ekowMUZIMUVuNmt4V1VXbkFyX19MT1p4V3ptQ2JodkJCWktuakYtVXlVRHhESGJJQ1o1N2tyTUJ4d0U2UHNkamRqNDFmc3dr0gG-AUFVX3lxTE1HOE1TaHZlMU44cDRFNVlPb2hYLVVYc3dEcmNFSHJQN1JNT1gwR0pHc0xjTGxrbWhhS1UyM0VJSDRNOUMzTTNvYmNkNEwtaGhEU2w4UVo5NGpQWWtmZlRRT1o3V2xSM0xrSEpJN0J3X254bmxfdHJkLTVUM183VjdIc3JqRTlqR3drS09PVjJZaUFTdUR1aC1BQ2FJWG9wdURTbXhrakRBU2tqbUQ0eWxHeEVEVmNyVlMxck1GLWc?oc=5",
+   "fecha": "2026-12-13T22:51:41+00:00",
+   "resumen": "",
+   "impacto": "Cambia el costo de materiales importados y el ritmo de inversión industrial, con efecto en oficinas de plantas nuevas.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-59ecf9d24ac4",
+   "titulo": "Industriales rechazan críticas de Estados Unidos a la manufactura mexicana y advierten riesgos de nuevos aranceles",
+   "medio": "El Economista",
+   "categoria": "Economía mexicana e internacional",
+   "tema": "Comercio exterior y aranceles",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWXB2UGJWeVQzb0VJb2tTZTVHUWdWbDZpZndid191RUxfam5WQklERVNfNktQalQtT0ZxaWlxVUNCTXNHVjNUaFdXZlZCeDBfN2hBeVZxcDZldlFFYkpfRzczSEpRb1VyODlfRXE4QjIxeTVEbjdLZjlQRnE5MTNGcjZyaTFoc3pZRllzOHZCU29NSmlBeE5XMEJGVWRMWHNXR3B1TFpNNEhtVl90a201Nm5nczdrM0NTN0t6ei0ySFM4OE1iX1ZRc2lhU3BoWFM3azFjZTlrOE9tSkNhallYa0tQRWhfSUVnaUo0NmtXa0pCMHpZdXfSAfsBQVVfeXFMT1BzQWdmaVZ6RVl4SHRHN1gzRHRqYllMWEp0M2pWRklaeDR1RkxwUTJhWHNTOG9udEtlbEN6d0JtdllibDhNWGdTcDF1WnF5V2RLU044Vm5xT1ZGUHhNb1VIMGg1aEhOWGEzOUlwWk1qUDlTRnZnbndlQndrUWUwbnIwbi1CYVVRekZOUUE5V0x2VWJHenlTMEVRdUVyZXN1UHlBMXo5QUNtWkwtbnBBSTl5TXRHOUkxZk1lTkdXVTcyN0ZJUnBuNV9uNDVLYkphOTNESXpCU2JwanJyVmtvWXdzeFpJZnNtS2k4UXdQZW1tdE5mVjZFZDNBY1k?oc=5",
+   "fecha": "2026-12-13T22:33:50+00:00",
+   "resumen": "",
+   "impacto": "Cambia el costo de materiales importados y el ritmo de inversión industrial, con efecto en oficinas de plantas nuevas.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-d8ad0755f0c2",
+   "titulo": "Un whisky indio de 6 dólares supera en ventas a cualquier escocés",
+   "medio": "Forbes México",
+   "categoria": "Economía y política económica",
+   "tema": "Tipo de cambio",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMUNKRWp6UUxFMjhDbFJTWEEyZm45Z05tQmNOeFduVWVEZ3hoeGxjM0VSRkswcXY4YmdiZDN6NThKc0o0M3FZb0ZYMUp4WDhqTVVwUmNMZHFZNGlRU2llVUd5RTFPX3hJVmFHdFR5ci1IQS1iVjlxd19TVzVUdzU4S0dDY3VsdXVYQUJPa2hPaDVXdw?oc=5",
+   "fecha": "2026-12-13T21:41:00+00:00",
+   "resumen": "",
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-486273737052",
+   "titulo": "Ley de Rentas Justas avanza en CDMX: Morena logra aprobación en comisiones",
+   "medio": "Expansión",
+   "categoria": "Gobierno e impacto económico",
+   "tema": "Leyes y regulación",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX2xSWkR6RlF0d0VPV2RWNGZoeVVqUkQwVFZSdmQ4elR0Q3A4b2lCZGY3VVd5azYtejR5M0R3YTdQdEtWXzR0aGdqSkpZaGRETlZCSlI3c0tsVUNxd24xX1M0X1JOU0VfYmhQNTRPUmhCeFpJQ2RvMkpjQ0hIaE5XN3pkLTM1VjjSAZQBQVVfeXFMUDhrYURVRVdkdzA3TjFIaHZNU1FBSVE4SW9GbVBtZGxMd19aVExXZlFRckpaOVVmOElTdDVKRkZFNlNELTdua1NCM2tERkRTS1hlS1hFRUdMZERWMU41WHNpNW5fbUY1VXlrc0Z6SGtPWEFlYldEM0tqRWVsbjdBZzhZTC1zNzhSWjZtX2JGNFk1UnQzZw?oc=5",
+   "fecha": "2026-12-13T21:07:00+00:00",
+   "resumen": "",
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-4579b8c9c8aa",
+   "titulo": "3 claves sobre la polémica reforma a los seguros médicos en México",
+   "medio": "El Economista",
+   "categoria": "Gobierno e impacto económico",
+   "tema": "Leyes y regulación",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnI0UGJnb1IyZmJZeGYyRG5LQ1dEMGllbUJNYlpKTXRCbE9TQ3FtcjNpZHlJUkNPVE1RWi16amxsVmVTdWRlcXZCdlpRZXhPRHlPaGVDdFFPTFBqVGpha1dxMWF0Qk83OERobmFJVVhFbDNpUXIyMXpNOWtSSjV6c19wdjR6ZkZWTGlsY2JNcmlrbXdmSm5jZUhUcTVIbTNzai1UMk9XM1lzV2Q0WTVDSFU0cmdMSVFPVi1pUGd6N0tXZ9IBxwFBVV95cUxOSjlMQUpwVHc4bkRwWHl3YVdKQUdnQ0dPMzRtNFlJRWpqOE1YaG0yQ0RpRE5rN19mS0FhSzVscEpvbHRuUDE3aXRjNlBRQU42c0FleW1na0hXR1JTZlhVOUNLanRSc3NrZlYwNWNfSUM1TDc5ajhqZkRUdElCMUd3MEtrbGg4eUtrWnBOT0N0aVRQdkhSTkx2ZFBtdi1XQ043Rmc1aXpLVk16OGpYd3VxYmswU2lVRjJJYm1ScHRaT3ZmR1kyT21R?oc=5",
+   "fecha": "2026-12-13T21:00:00+00:00",
+   "resumen": "",
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-8a79ac6ea474",
+   "titulo": "Congreso CDMX aprueba que robos sin violencia menores a 6,000 pesos puedan resolverse sin cárcel",
+   "medio": "El Economista",
+   "categoria": "Gobierno e impacto económico",
+   "tema": "Leyes y regulación",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRmFCcGRaRUtQb0NvWTFrVnFqZHg2ZF8wemE1Ul9FdlI1MWJYYURUc2pKQjlYaHh3RDJvSnJ2b2Z3WXVUZTVqcUdGVE85bUR6NVFiZEZVQnFQMEdCR1hjZHlBanFiWFUyRHlJY05kdGVQZ1d2bHNiRktVVDJUbHNGMlBqemkxWmlWWF9xTHZMczRzVkJoUTJLd1dxU3ZxNGNWU2FNcG5mRDFJUU1kT05xSm5VdWlabEY3dk5kQ2pVWXlhT0xDbHRBWVBsQjlkWHBHZ2N3Rld3UkVRUnJs0gHiAUFVX3lxTE1xb2MxWjB5ZzBHVWNELW9ySnlXTHJjaFJXMW5KYVFWWXhSa0pIVzJ6U2xjWExSZ3M1RWVxaE9FbzRpc0ZfejRiNEFsc3VteklwbDd1ODV6aUJqcDByc2laY2VOTl9iTW9XZWp1bnpkQkctX29EOFR6RXk3cU1QYkFGa3JHR3Z1Rk1nbFRoOHgyOHBCRnlnd0JpOHdWSThxVG5OaE9GbF91aV9PSGlNQWpJYzVad0J5Y3RrOFZCd2VQOGtPWkRLdkw3N200RURTWjJxTlhEdHpYUWRJcF81dGZuWUE?oc=5",
+   "fecha": "2026-12-13T19:54:21+00:00",
+   "resumen": "",
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-868205fec09d",
+   "titulo": "EU señala rezago salarial y recortes a la reforma laboral en México como competencia desleal",
+   "medio": "El Economista",
+   "categoria": "Gobierno e impacto económico",
+   "tema": "Empleo y salarios",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM1pQV2JyU0o3TkRhclFjNDBrVW9oTDFQd3BfYW5PblVnTzNYckpFMTNfbURIYmpDSzllanl1MHRUaElZOW1rRHRJSjJ3bjdZclZQaFo4NmY1NzZOUElrbzVkRG11TkdMTUpadnNkOWdYcXZPYmMzNXVvOVlmS2hXT3pXdGxRWDUwMjJIaVVkR1lGdVV3T0NpYUVkUnh0dk1fRTN6YS1IY1J3ekhvLTVpT0N0X3pBQkhwejBqTzJ0RGdGSUxLTXVCUXIyZ28tQXdZcUJ5S3NR0gHbAUFVX3lxTFBPTXdCUlE5QVREWG05MTZfRHRiaENWal8yalN4U253NU8tRnVwVDdtT29Gclk5WlptZElYMm9NalNvSVZXV1R1X0RjUS1FdWNPRzEtbFVibzIwY3BCaGQ2LUJWcnNMYmNjVGUxQW5TU1lSMG12MFk2bldEV29ZMFVOaUtYTTFfSlVWc1EyYllLTU9QRVhQWnl3M2hEaVgzUnlqeE9IckN6N1YyTi1ZQ2tVWV96dHJER082ZE9zYzhBaEs4MGExeU9YR3ZzZmNvbmswSmpPc0xZZ1R5MA?oc=5",
+   "fecha": "2026-12-13T18:16:43+00:00",
+   "resumen": "",
+   "impacto": "Más contratación implica más espacio de trabajo; cambios laborales pueden ajustar presupuestos de proyecto.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-4a83eb8c08ed",
+   "titulo": "Sindicato aguacatero lleva denuncias laborales del campo mexicano a Washington rumbo a revisión del T-MEC",
+   "medio": "El Economista",
+   "categoria": "Economía mexicana e internacional",
+   "tema": "Comercio exterior y aranceles",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSjI2NTZtWTd3T2YwcEVJazgtYXM0cFkwdHdhcTBhVlFGRGRZVEc5dmNqVHJpOXp6cGRNWXhYeEUtRDQ2WHBCbkV6b3M0U2tMcmVvc29WdGd1YV84eHQwVmFUS2s0elVCaTltVEtldVgzNUlaREtHQVhTQ1Y4Mm1sTWw3Z3lyVjk0azRVQld3SFZGcDRsc3JKTlRHTU53N3pUOFJzczJUQ09TQ0FIRXd4UFNXb0s2UWp4NVpzLTVnN3ltSl90c1pZZlBkSVc2OGJ6RDdhVTNGUDdGVVY2TDZJU2ZVbjVraEh3TDJv0gHwAUFVX3lxTE5nX1FUQ3R3QWYzTnMzQUNDM2dJdnlISkkyOHA4Uzkzc1ByaUk5WDdNQ3NnYWNOTEpXeFZ2T0FDVmJSY2FmTHBFMi00QklhQ3Zid3FXQW5MOGt0MGp1b2NhYUVQMDRvckNQR0J6RnlxZ3Z4Q1phc0FTOTcyN3VBaVlZMlZaZjNoVUR1QUJXYV9DanJoYzY1TXhaNTd3NUtTVVpzdENub0dSUm9rcmpNQS1wcU8yX0hnTnpSYVd3Slpkck9MTWNPa3poREF0XzhKWWxCaGd2NXNZc2R1SnBIamo1TlNnY3dDczRON2hoUWJwOA?oc=5",
+   "fecha": "2026-12-13T17:31:36+00:00",
+   "resumen": "",
+   "impacto": "Cambia el costo de materiales importados y el ritmo de inversión industrial, con efecto en oficinas de plantas nuevas.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-1aa2d7f06e9c",
+   "titulo": "Organizaciones populares, movimientos de vivienda y colectivos ciudadanos respaldan el PGD y la Ley de Rentas Justas",
+   "medio": "El Economista",
+   "categoria": "Empresas y grandes negocios",
+   "tema": "Mercado inmobiliario",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUWwzUjB5TzJkRGxDWm9LTXZuVUlBbGFmMC1QUGU2THJ0ZW9pbGZBU0tBWWtnYTh6VDAyUGRSTGNhLXJIUWRSeGtIWDk4REZqNE14UFA2UmJJZFdZOHFQa2FWLWNDcDdMQXhRX3lBMzl2Zkw3RnpUZkgxS0pwSmJtZzJSVTJKY3JNSG4tZnpTajB2WlF4b0o5TTdET3pRYjhab3BZNi1PTXFGTmVBVmo4cWNxUk85NnZqcnZWbGpFYkVROVI0UXRZbEJneENZQk5BV1lBV2F4T24wVHUzRDRGaWZmSEsybXVld0JQYjQ0X1BhQ2PSAfgBQVVfeXFMUE1ZdHVSdzZLY1BTbi04V1RDRnhfcUtfX0NhMUMxNWlLZXJYVEhkWHF1U1hvWGhHQ2dfdXFla015SWNWa1BsbFlxSllNdUx5T2JsV01wRl9mM3gzYzBOa2MyS3pfUWxydnpJbmVPZTFZNDlRbEdDYmlyTWljM3FyUmg1Z29sVnVqbWdXQnpvblBwVllFU3N6Tmw2N0ltakxESzE2RlcyQzB3NlhvUU03Rm5lclpvbjJmdTlpUUN0MXdBdjhmSUhKZHIxZ2hucEpvTHYySHRwVnJ6U004WnUwcWpKRmVCRG53VHpfTTFYOXVBRmlzaXhxVXM?oc=5",
+   "fecha": "2026-12-13T17:04:18+00:00",
+   "resumen": "",
+   "impacto": "Refleja la oferta y demanda de oficinas: menos espacio disponible suele empujar proyectos a la medida.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-bfcfe15984df",
+   "titulo": "Vietnam reducirá a cero los aranceles sobre los productos industriales de EU",
+   "medio": "El Economista",
+   "categoria": "Economía mexicana e internacional",
+   "tema": "Comercio exterior y aranceles",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdjBPLWFXYlRFZ1ByeWdFbzdEekxCanY0U1FWamZnb2VIVXA2SS1Zd3RFN05mR29hNk5Fd3JsQTF2dVk5YV9BVlRjMzVmWGt2UGRlci0xbG1scXJVLTVuendWVTl6cmlyY1Y4NmN3THhzblpSZ1haUWNWMXJWdy1OaDN5dFlvZUxKdURXZ1QxbnFPUHRiZlZVS2ZYeHZYekhQMC1SVUFCWFN5bnZYc0VMekJkdHAzNzNNdldzbmRxem5RbEXSAcgBQVVfeXFMT1htTjJwOXNWLTBYVHlmVkJiTVJPQ0xHV1ZpaW03TEFTN2dVTnpsdDZVaF9hakluNGFpR0E4V2ZwOUI1V18yNEg0cVVoYjRoM0pLMG83cTVYQm45RTZ5d1RJOFpEaGZBbUZfYWd6d0hXb1ZKME92Q3FqZzVrMHpLNkVZLWQ0eGhJbkU3Q1Y0ZFk5UzhSQ1Y1ZWNSdGJlRFEtcEhzdFBfa2ZXbHhzT2tTV0VTSmxIRHdZakJVdk5oS1l1dHliU2F6SWI?oc=5",
+   "fecha": "2026-12-13T16:54:34+00:00",
+   "resumen": "",
+   "impacto": "Cambia el costo de materiales importados y el ritmo de inversión industrial, con efecto en oficinas de plantas nuevas.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-c11a08311f3d",
+   "titulo": "​San Luis Potosí, tercer lugar nacional en reducción de pobreza laboral",
+   "medio": "El Economista",
+   "categoria": "Gobierno e impacto económico",
+   "tema": "Empleo y salarios",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS3RiNlYwQkpIbks2eVF5Zk5oZWsxRk0tY3BEM2g1RU1SUlVyXzBRS1A4UzBWWUxQYnNHMExCVlljcVREV1lBRWkyTl95S3pSOXNIek8wUU5KYk8tbUF1bDJNMjdSTkY5cnRMWkR3Tlp6X2JfZlZKbWRaOWlKZzg1M0Q3QkNTNnBTYmJ0M0E5a3g4Sy1vM1g3X3FYZE9oWDRObHFUQm4zb2NPbjV2Sl9EX3V2QWV3MXJMWkk3U09aRHdkWWfSAcgBQVVfeXFMT0hKVWUzZGtweVJwOU9zU3ZfV0pLdUVSOGdOTkdvZHlXZHV1MGdGYlprNHNuVWpPeVl1X3BTYktJU2JnNmRJTVpMb1V0X0d2bkZQSTMtVzVQd2lSNHF0cmJQVGx5M2ItZzVyejdhX0RFejA0ODV4VjM0U2NEVlhQMGFwajlDMnQyWVdDVE9Jc0g4Q2tsSnFCV2hudGJEVGxDQ0FYZHktU0NLTzJheEpxbnFyYUl1enFIZGs5VHpvRzhUNnIwRUNIYTA?oc=5",
+   "fecha": "2026-12-13T16:34:06+00:00",
+   "resumen": "",
+   "impacto": "Más contratación implica más espacio de trabajo; cambios laborales pueden ajustar presupuestos de proyecto.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-7eb36764775d",
+   "titulo": "G20 2026: aranceles, inversiones y comercio, ¿qué está en juego para México?",
+   "medio": "El Economista",
+   "categoria": "Empresas y grandes negocios",
+   "tema": "Nearshoring e inversión",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTXNUWGJpRE1zWjlWaGpYVTZvQ2d3dmVQck52WFBGVTdxcW1YVmNTV1FmMTZ5ZVpwZF9GU09FYVNNalBHRFVuNkE5aDBlMjM5LU04ZEtIbnI5cHlQblNRaEdtY2NQbU0wbjdfSGl0MnZmWnpDV2pOcTdoeHZCY09aN3gwaXZ5d28zcUg5X0NXeFluZXF5Q3U2VHFick5MeGpjNUtrWDFkcEVaQ2dNZm1GbENWR3XSAboBQVVfeXFMTU5rd3RRRzZyWXNjM2lKZGdGaTcyUUhveTBfbGRtRl9FR2tfdGNHYW14WHl4cTk5RDZtTDZ5RFBGc0xPTy1KZWNkVDBZbnVhMTdaRG5iX1RoZlZPMlNhNFAxaGoxdGVDQWZWcWJqbVZHOVQ2RzctNXg4TG5vQWpWbnVaOVhhN0N1LVFJNDBkOEItR1ZxUGl0WjA2bVMzZDIzSDdaZHN4R25tOHVfN05nOUx0eXFXcS1wSE1n?oc=5",
+   "fecha": "2026-12-13T15:00:00+00:00",
+   "resumen": "",
+   "impacto": "Señal de empresas que llegan o crecen en el norte: futuras oficinas y sedes que necesitarán diseño corporativo.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-97a0da576455",
+   "titulo": "Bajos salarios y escaso apoyo ponen al descubierto la brecha en el futbol femenino, dice FIFPRO",
+   "medio": "Forbes México",
+   "categoria": "Gobierno e impacto económico",
+   "tema": "Empleo y salarios",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1h5Ung3WF9pa1hhWGJ4WlJlYnAzVVlBR3EyQmd0c3lEXzU1ZEZxSEpfU1hZN2lRTENtZHdLUTdoSU5UVUM3VkNNTVJyMWVYV2h3Z3pGNkxfWUU1SEktazRDSldxZnZxTFVFUW5FRE9OU1FNR2h3WThZWWVZNVQxNzVNblo0U0V0SGxjNi1OYW40b3o1SDhIXzNzdHZXLU1LUVJlSTVVRmZSUWdVS2lfaV9sd2l4MWNJ?oc=5",
+   "fecha": "2026-12-13T14:46:00+00:00",
+   "resumen": "",
+   "impacto": "Más contratación implica más espacio de trabajo; cambios laborales pueden ajustar presupuestos de proyecto.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-b139e83939fe",
+   "titulo": "CDMX es la cuarta ciudad en América Latina con más autobuses eléctricos",
+   "medio": "Expansión",
+   "categoria": "Gobierno e impacto económico",
+   "tema": "Energía y servicios",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaE1CTTR5c21oLXFnazBwNlRpRm5PNzBuMzFQOEE3WGhTV1FMdmpRZWdFa1puYkFHQy1uVDdYT3ZqQnRURFZHMUNTclk5SEQtcE5DTGVEWGFRaEUwRk1Kb0pPMkxPbi1sSlU1cFotOXRzMTBoMTFnUzJnX0kxaWZhNnNETHdLN2h3RzZ2X2hVem1SMGxKYnN1aFJXRkfSAaoBQVVfeXFMTmFUMUdndHY3cU9XNkRvN1RhM19WN0ZCekhYUE50SFNyQ3VFbmJtQWZuQjVOeF9Bd0NYWGRHZG9JaTgyOHF1eWc2SWRGRkFTVDR0THItSWc2QmVQbjBMZG44aGxBZ1JTQmN5Szd2N1J5RXJiNTZZV1VBbnN4LXQwNjUxNklMRzY4M2NZd1lhZFRkd2pUYmtObmNOZGdac3UyeWNVTTJEa3BNdmc?oc=5",
+   "fecha": "2026-12-13T14:29:57+00:00",
+   "resumen": "",
+   "impacto": "Influye en dónde deciden instalarse las plantas y sus oficinas administrativas.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-fef15ef16e3f",
+   "titulo": "Ley de Economía Digital: Hacienda quiere que pagues con tarjeta… pero clonan más de 100 por hora",
+   "medio": "El Financiero",
+   "categoria": "Gobierno e impacto económico",
+   "tema": "Leyes y regulación",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMjNGa1Q4Z3BVSV9qNm5qaE9uLWFRcjNMRU9NNW83TWpFclExQU5keWtaYkctZUUwM2lBanhYandYLVZndnV4eTI4dDN5UXdHT2ZJeFo2X3J4UTZic0ZJSWRBSWtlUThNRFM1U1RwRDRqSzhVbmgxT0lja056V0RWQ1Y3eEJNY19hY3djNnVqVDRPZl9YTWNobUlncXUyUzNqcC1kSUVNd2Y3aEhja1c1VHBRa20yVXZoclpxRFI0UFdHMDB3MWVhM3NMWnJfNkhqTXdYcUhvZ1VpR2VNUDZuWXF5bHNDUQ?oc=5",
+   "fecha": "2026-12-13T13:45:00+00:00",
+   "resumen": "",
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-44ed418f6c0a",
+   "titulo": "Para no caer con otra Marilyn Cote: Así es la regulación de la publicidad en redes sociales para médicos",
+   "medio": "El Financiero",
+   "categoria": "Gobierno e impacto económico",
+   "tema": "Leyes y regulación",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUE4xV1RjaHVJT2RWOXVpODZMQ3hFM0xHd0hvbmZTWmRsOTJRTnZrODJRd3JIbnM4YzRMX25kNmp1QWR1bWVWazZWNUpsX3Q0Rmh2WGJrWlVKMUl1MklGamZJclZzVEZzRkNLRzNWRHFLUEVZLUpablVIYVBmMjF5cDFVZGp3b0tHdGpZSG5WQ0RpbUxIVUFocEhSR2dPZUF1M21IOWoyeHRSZmRuX3RNLXhtVk5PTzdrTEU5TjJwZlhZQk9XenItdnNIWXkzWDV3Z1V3d2l3SVc4RzN0cklBRlV0eFpNQ2c5?oc=5",
+   "fecha": "2026-12-13T13:00:00+00:00",
+   "resumen": "",
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-a5636deb5dc2",
+   "titulo": "La historia de la meta de 3% para la inflación",
+   "medio": "El Financiero",
+   "categoria": "Economía y política económica",
+   "tema": "Tasas e inflación",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSy16YmRpUk53RzNaanYwcXFZTU9IMndWY0RyY1Z4YXBaaUJucTZUc2RwTkg1c1hSRkRXOUowVWplM3NGMkRyUGpabUkzcThGZWZWbzlvMXJsNC1nejVBRFM1bm5aYzVSdHI2am9PS0RhYnZxVmt1UklpZlV2UDZrcFh4VkZRNVp3RGRSNkwyVXp0Wk1haWE4N3FFWG8wcW1QdUJvT1RHcHg3UFFCTlhwUy1WYzY?oc=5",
+   "fecha": "2026-12-13T04:03:00+00:00",
+   "resumen": "",
+   "impacto": "Las tasas y la inflación afectan el costo del crédito y la decisión de las empresas de arrancar o posponer obras y remodelaciones.",
+   "enriquecido": true
+  },
   {
    "id": "nt-ca93e49a99dc",
    "titulo": "México rechaza críticas de Estados Unidos a su política industrial en plena negociación arancelaria",
@@ -232,8 +498,7 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVDhsdjQ4QmJLTmk3Z3FnSEJoWU5Gd1YyZUcyNjNxVkIxSUQxdUR5WDJyLWRlU1dfQWdFV3ZjSlBmU3Nrei1ZYlYwRGUyaGpzOGEwOUo4Wm1FODRPaS1PU0prU1BnZDcySFRudDRDTW5GY1d2YkI2b0Q2U0RncWRDSGx4MXNYQ2N5dmEwZWM0SlVTaDFrX082aVQyYUgxTGhDZW9VS1dvMjlTdGpLa3NhVXlvWmVKT2dFOXRNN1ln0gHDAUFVX3lxTE82OTZaTjFNbEE0ZEZCdHZieEJmbUloNDJ2ek1VMFZQTEQ3bTNaSDhiVldaY3d1UEU3REZLaEZIazBVV2RGUnJGY1BBWXVEZzhod2VXUHkxYjlqT0NDM2NDWjNnUUVWV0lmYVhMWkE3Yno2MFlqSDRUZ2p1c3JtZ2RESUxJa0pTaGRGQmNtNzdXcUd3azY3Y2FtYU1DSVFlV2Z6emdJcXNSbWkxd2NFM3Nid2FiR0YtVHJxQ2tKYzMxUkNRaw?oc=5",
    "fecha": "2026-12-12T01:53:02+00:00",
    "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
-   "enriquecido": true
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
   },
   {
    "id": "nt-4a64b22d75c8",
@@ -244,8 +509,7 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY0g0RFM0d2E4N0Z6S2ZmcDlQeDczSzNPaHlReG5qQ3Rkd2hpX3FILUpxUmEtS2JocDAyNU84cVRKVTMwSW1YZnFBMDZHLWdTOEkzSzlMR1VnNkNfX1BNSDRpZkQyeUEwc2lvV0RmdzBxZ00xVFpNaU5DdVhCWG9CTjZ4bThRT0QyeDVhdE5OcHFzZXk4NzVURF9PWWJuRE9aYXFEVDNZQjQ4NEZnVU1BVUVrbnlGaEZTUnU4?oc=5",
    "fecha": "2026-12-12T01:10:00+00:00",
    "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
-   "enriquecido": true
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
   },
   {
    "id": "nt-0f7d765a3da3",
@@ -268,8 +532,7 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZXliU1pEdVZTR3ZXMW1rZ0cwOWh2ME1mY3JMNGk5enU3cEdyME53UEF4VUtFYzhzRFhIN1BRNzJrckVwSEwzbjVkbzdrSVE2bm1lUjhITzdDeVhGOWlJMTBaVlJ0YzlKUWU3N2NFQ2xRSWJ6QnI3RGJRelZOMU1iZWM5ekMzWEdWTHhVZmpkWm5YQ3pHelB5UjVYSFlVNlplRUhsVzV2b1U?oc=5",
    "fecha": "2026-12-12T00:08:23+00:00",
    "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
-   "enriquecido": true
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
   },
   {
    "id": "nt-75525fc89156",
@@ -280,8 +543,7 @@
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYlRKWGVJWXAteHI0SkhDVGpodldSYnlGMG9DaHhwUWtYTS1EWlc4RE1uTXZIc19QMGVTYTFDMkVFRjE5dU1HT3UwaXROZm9sZzVCZWNkUHhCbTJCaTBKZ2NqUkcwUEFDbUJaRHI4OGxlMU41T0ZwTlJRSk81dlBxWkRNVzcxWUtDcGxUUlRDU1B0RUFsVEt0RXJuZU1JMnlKTXZ4MUVaWDhGNHM5TlNzTGpNV3hkTnhCTzJrdmxUS0hRNl9TT2tabWdLX0ZkZVRKNmRsb0JPUTRXQWR6?oc=5",
    "fecha": "2026-12-11T23:41:48+00:00",
    "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
   },
   {
    "id": "nt-5bd733505da6",
@@ -292,8 +554,7 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc3Ytend6SG83a1Y5d19HMlJEc1RXbDJpX2tvNjlKM01KRWxSYmdqMEpzVVlpZkF2dnZ2Sk9SemFFRG1WRTNIQTM3SVlVTWdFclBwRkFqRW5FZmZ2VHVQSjVYV0xFUlB6b3V2RjZCU3dFWTJsVGFzdHJpMzFwN3N2NXpQS2o5dWJ0WlJqRXJHWElvbi1oUDU2MUt6SDNObUpyZHE4YndRaHRwNWF0cndUeWhYMWgwbzNPcW5KcmYyTkRfazNYNmN4bzVwaWFjRmFxRmp3VWo4N2lMcURsM2RxSA?oc=5",
    "fecha": "2026-12-11T23:30:17+00:00",
    "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
-   "enriquecido": true
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
   },
   {
    "id": "nt-1212746bb59f",
@@ -304,8 +565,7 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbDdIaVg0SEgwaW1kLUs3R21FUjhEZ1VnajV3Z0xtdmYxaTBjQ2J1cmNFU0xuTDAtbktUZ1h3NkxkdTNiNE9vR3B1V2dUWWtmYlZ3UDJxbzZMR2JjNFlydEd0dVZoLXZKOG1WOUFEYTlnbEFqN25nN0w4Tjh6SzUyV3VJbWJBR09JWjd4NGFib2xiazFsd3pxM0JmQdIBqAFBVV95cUxOTXBDOFI2OHRpQlk2YXpWdTJjd1Z5T25aVF80U2luejY5a1JHTnNkblN1M3N0cm5zQlNVZEpIZGJaeFFfOXMwQjI5c3B0Q0JhMmhkNDVLMUtIR1czcDBNdFpSZkN0UTlzd3VIemRLTm1NR25wVERNUEJEM0Y4UFFpTVVMd0xmOVdVY1dhM0h5T2xBS0Vubnp3QW1tTW90Vjgya3FfTHdjSGk?oc=5",
    "fecha": "2026-12-11T23:21:00+00:00",
    "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
-   "enriquecido": true
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
   },
   {
    "id": "nt-0a3242c54d59",
@@ -316,8 +576,7 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUS1JdE1DRzRiVHNZWTNDbjdEdjRLcW91YTBRdkQzU1A1bzRmdE5OZGZzSkFHMDhxdHVwQU9RSWg5Y2xnclM1REFPMXNQRzdrWWVFOVNwejZnUS1qS3paUXdwdVUtX1ZPYm1tWmpOWGl2R2k5SkM3eXRSQ2ZIOFdsZW4zN09vRTI5OFE?oc=5",
    "fecha": "2026-12-11T22:43:23+00:00",
    "resumen": "",
-   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos."
   },
   {
    "id": "nt-cf4f8996a20d",
@@ -328,8 +587,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSzE4bjRjWWg0VlNlMHR1NkZ2SlpnMWN5VXBvN2t4SDdRTVVER1E3aDRUVEdhTkdGTi1OR29Ha1k1R3FINDJVNEROY2E4T1VIWkRvd1U3VUh2TEJyY004QUl3ZFRlaEpJQzBJMjk1UXl4M3ZqZFFpVnBGQ3BqN0pKbDVUSndzRnlRalBDel9kWU9ibC1KNnVGdjU3OGZzOGllSmIybDZmU1dvb1diMnF6ZElLeEQ2and5NXhGemhBckY?oc=5",
    "fecha": "2026-12-11T22:43:23+00:00",
    "resumen": "",
-   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos."
   },
   {
    "id": "nt-9ab2e0a636c7",
@@ -340,8 +598,7 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTmtPRXE1MjlabUk5X0ZEWDRUR3gydy0yWXpGeHRPakxsQUlKd3prY29paTVuZnExVGVpUGNoWlI5Tm9LSXRQN203WjNNZ2FJbS13cXNJOFFwM0FfUVNQYm5TZ2ROZVdHUGZZbF93RUtJNGZ4UmJFOC16SmhoaFM5QWFnM3lyaHNWQjJNNEJ4c201UW8zVkVuZExJVkczUkktQ3FpQUJma2oybkwzc3A5QmlPRHZEQnR0dUxGc0M4bWtLM0tpVHBYONIBzgFBVV95cUxQZDJXbVBNdjQ4MDdVTUVVVzRMQ3diVzJ1NDNfWllRRTkzMlhSWk95QjFfTUZUWG5MbUlOSkJEMy1BT2dhMVlaQXFxX1ZKMnVQWEozeTljdldQWFdBdFB1TWFBa0p3SHFnd2hfalBKSFdwZUxhRnlKVkxkWkNmNzdDTl9vSHhtVkpuQmowSEVNWmk3X3RKczZGMTM2Q05sclBrS2pqSEVQdW03MVh3N3ZFQlFIakx2amFqUXZxS1l1bW04TjN0b0VWLWJfdVhqUQ?oc=5",
    "fecha": "2026-12-11T22:31:09+00:00",
    "resumen": "",
-   "impacto": "Más contratación implica más espacio de trabajo; cambios laborales pueden ajustar presupuestos de proyecto.",
-   "enriquecido": true
+   "impacto": "Más contratación implica más espacio de trabajo; cambios laborales pueden ajustar presupuestos de proyecto."
   },
   {
    "id": "nt-66cc04d8b026",
@@ -352,8 +609,7 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRm5KQUFwTmYyRDRreVlIY0FvTVN1Mm05aDVuaHYwbkN2Y2ZLQVd5eVRDS2xfTF96TnZRLWFjYlF6V1dzVW1rS0NkXy1EVnhuQ25BNFVUcTYzclo4Wi15UlJYSFZkVTRNTEhhTW90eGdnVXlEU0liazU5RlZNLWxOM0JURTRYa2kxM0NfemFRRzVSTGZJNXFSNEpTZXppelpPSHpQTmF6WEtfa1dYWEZMRjZ1T1BRLUR5Q19sTkFnel8xeXl1?oc=5",
    "fecha": "2026-12-11T22:27:44+00:00",
    "resumen": "",
-   "impacto": "Las tasas y la inflación afectan el costo del crédito y la decisión de las empresas de arrancar o posponer obras y remodelaciones.",
-   "enriquecido": true
+   "impacto": "Las tasas y la inflación afectan el costo del crédito y la decisión de las empresas de arrancar o posponer obras y remodelaciones."
   },
   {
    "id": "nt-c14ca01943c8",
@@ -364,8 +620,7 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSkpwbVdlX1ZUMkVuZXRuUWNZU0JabG9ibjRwbExoMUdHc0x6b3pXck9HM0JvWGNNTnRkR3VXdlB2RWtJaWh1Y2hMLXoyMlE3YTg2eGF2SzNrbmhtLUExN2MyRDlWakI4R0tsTEcxUk1rYU5vUkJTWHR5cWIxVGZNVE9KaVFtdGRWdDRRRnhmQTJyRzJodG9FRUlldTFLRVJnVUdpWEpjWlNZZW1mTmpmVWo4dl9zUnM2bEtyR2huSWUzWnhXV0o4REsxc9IB0AFBVV95cUxPT3VJSmJ4bmp0WnhWcUZmVVl4ZDdGMkVaOFFRbzF2WEZMWWo5elVpMEs1RjhtbTFHdllnNUs0UXRIRTVTMXhKYmlQOUlyZjFkQm1MeFFOYmVyeTN0UExTeGJ3NEV6TnBPZ29BSVdVdzhFdnZqRjNnaTVXcnE3ejhWWlBNVEtkdnFsUmRVdE83U2VyQ1pObFY3NjRnZDkxWERTYmgzQUk2VjBqY3R1QmE2Y1ZKaXBHVFhhZkRFcFphandoU1FDcmhqZGM0YXdZc3Qx?oc=5",
    "fecha": "2026-12-11T22:07:46+00:00",
    "resumen": "",
-   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos."
   },
   {
    "id": "nt-7fc0f88c7bf8",
@@ -376,8 +631,7 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjdMeTNnRWhneE4xX2N3SHhHOFlfd2lPeUlyMEhqOFRtak1tQWRYVDJJU0JrWGpEWjFmZGc3eHBWcG83ZU0yUUtHUEZ4Q19xaWIteHZLQTJYXzBfeHdTMjE3S0pYSVh4ZnJrbG5wSlE5bU52SC05TjlQLTRGMzRxOE5ldGFOUDViOUdjNHgwVno1S0pwa1o0WHM5SWFwTlJKS1dBazNOOHLSAa4BQVVfeXFMTXJNd2hya3kzemhsSV9PLWlLMkZyOEo5bXFvcUwzTU03QmlDbGpzX0hCcnNHdVRfOG85Y1RRYW1QYWdjS2swYnUyazFLVndfWFlDOGlsZ2lLcEZsOUwxZmtEZTlRYkFpZ3RvdnljNkF5ZUtHdmZmeFBiZHpDc3ZjaXRyUkRVN1l4elUtTF84bmpzQVdoREM5ZFZaNWZFRkVQSjlEdXdPd0VNcFB4VFpR?oc=5",
    "fecha": "2026-12-11T22:05:27+00:00",
    "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
   },
   {
    "id": "nt-f625fe62e49c",
@@ -388,8 +642,7 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXlEb2t5cllVcEVCWHo4VWZIVExPbEE4Y0xDQXdOTXNvamV6Q1h0NENEbU40SjlxV3c3QXgwQ19PSFIxSUJIZjhnemJfclNuWUdUa2lwV3djUW5KdGNyQ1VERjhBcFlzNVFwV3dNeFh4a3BPYnJYSzJSVG5DbExqQ3ZTcXU?oc=5",
    "fecha": "2026-12-11T21:51:00+00:00",
    "resumen": "",
-   "impacto": "Señal de empresas que llegan o crecen en el norte: futuras oficinas y sedes que necesitarán diseño corporativo.",
-   "enriquecido": true
+   "impacto": "Señal de empresas que llegan o crecen en el norte: futuras oficinas y sedes que necesitarán diseño corporativo."
   },
   {
    "id": "nt-4de223ca7ffa",
@@ -400,8 +653,7 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGVKUzNkZ3lBQkp2ZkFJYkhQTkhMOTBicUtMcjBLVFFDTkwtV0p4U3dGazRpWUluUVBBYkJfOGRGS0doME1FbFpzdEZ3dk9vV2dmSGRtcXZYUkdqV0FWM3g0WGh0WXdUVEYtMUowNkJqZTRkdUt2RGptZkc1ZzRKQUNlNnlLTE55TjFxQw?oc=5",
    "fecha": "2026-12-11T21:50:00+00:00",
    "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
-   "enriquecido": true
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
   },
   {
    "id": "nt-a5d79b5e952d",
@@ -412,8 +664,7 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3lkVVh0SldhVG9oRXVxZmRTMU52T0s2bFBVWTJtQ0kwcmxIWlJWWk1SeW85bkRsZmVUX0Q4TGwyTjFsV3ZSQ3Zldy1McVRsZUhITmVwb0FQS0xWNFZ2Z0l4bUNCZ3ZkdDNROEg1WmFGQlJ3djh2NkJQSXByRkJsNkRHdWtoUVR5eGdQUkZMOWRwcGgxdlowUHZjdEpNLXNsckswWm1nVdIBtAFBVV95cUxPQ1NMVjZkd29RMXNQbWRxcjNibE9qLVVXVVplTW1ibmVKTUpGRDJ6SmZsSjNvd3ptNzF2eUZ2d0p4QTcya2cwbzBlRGktdUlUdlNzeWdGY3F3bndFb2FoUFBKcU1HbjdFTkszeWR0RVg1VVM5Z3VaNWFlTl9EcjJwcWVhemhBaHY1WlFTYWVqSlhFWjNSLVN3UmhCYTNXUVZHaDU5VUxHNlpjRzEtaWdLWFlmOEU?oc=5",
    "fecha": "2026-12-11T21:47:00+00:00",
    "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
   },
   {
    "id": "nt-1d9633232115",
@@ -424,8 +675,7 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR3RYcVJmMVQ2ek9aSTlQbHN0ekM1X3lNQTIzMHZHN09yT19nLVh0eWhuTld4ajRuT3VlMUNtZ0FHUzBDVkQydWZsSFpyNDUzekdDN3ZTRDVFdW16eldlRzVuSGpCVWlFX3g2WkZLcmx1ODlkZWp5d3ZCUUU0c3Bjd3ZZbDdjZVZNTGhtYTE5UTVjNXUzX2ZGeUdjdS0?oc=5",
    "fecha": "2026-12-11T21:40:00+00:00",
    "resumen": "",
-   "impacto": "Cambia el costo de materiales importados y el ritmo de inversión industrial, con efecto en oficinas de plantas nuevas.",
-   "enriquecido": true
+   "impacto": "Cambia el costo de materiales importados y el ritmo de inversión industrial, con efecto en oficinas de plantas nuevas."
   },
   {
    "id": "nt-37a021e8c074",
@@ -436,8 +686,7 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3pDbk10UGZEM19Qb0t3cmxlcmtkV0hFQVJrR2FHX0tJdXNhdHVWaHNRUm1hdmJEYjhOUmtCc1dTajdHSm9IQ1Nac294anpvMWRVMnJYOTR0Q0Y0TnhUV0JaLWtZYU9XbkRwVFQyS0ZaU0RURWhDcGtjM1pPVVVIZGNqb3k2WlF2?oc=5",
    "fecha": "2026-12-11T21:28:23+00:00",
    "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
-   "enriquecido": true
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
   },
   {
    "id": "nt-ffd310b2ec0f",
@@ -448,8 +697,7 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTXBXcGE4bnpYOVhTaVBKM1JheXdKNkcyU2lnUlpJTWVmRkVZZG9SX0xJcm12Y3R2cVptREV4UGkxanJnVlRSX0pmd2EzSmxzTTVJMVc4dUV4WmZvRWNNTG9NNV8tQXEyNnhWcV9GcFdaZm5oXzh5WFJldjdTTGYzVS1MeERTdw?oc=5",
    "fecha": "2026-12-11T21:15:00+00:00",
    "resumen": "",
-   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos."
   },
   {
    "id": "nt-7fef323b22d3",
@@ -460,8 +708,7 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd3EwUnFFMkNUSWkwanh0dFZvelZrbks0UktRa244VXdPTENUQmN2bDdraUhlc243SzNrb0pILWQ2dmhna1pka25JbEJoU1hSVVY2MHduOWp3R0E4M2hJckpOTU9aRXBxVTRPUW5DSzYzNUl2OG5SdTJ3V1VDMk9wTWVBa0psWjg1YkE1dU1RdXZvakU?oc=5",
    "fecha": "2026-12-11T21:13:00+00:00",
    "resumen": "",
-   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos."
   },
   {
    "id": "nt-e4ccfd51d2cf",
@@ -472,8 +719,7 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMkxRU05QOFlkS3VSZWNkV3BvUE9GSGRHV0tTQTlPVVZxSVJweXhMeG11emJBUWdGalJTY0xVYllRLTJwR2JCWGtvVlNHVFNSUW42Qm9iWGdaeDhoa0RsVTNWRm1pYnplZkV2TGlpSFFURVVlV0Q5V2tHMFhmVkpDS3M1NTNlR2YxTFdwaEdleXBGZ0pmMDVPbW1KZlBRbUdVdkJ0aVVDeFppY1BEUU1pVEE3QWZzNnpRRklYVWJVbXBUS0xXa3EzZ2REajhINXhTeURLUUpNTnUxMDg?oc=5",
    "fecha": "2026-12-11T20:56:40+00:00",
    "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
   },
   {
    "id": "nt-5077e960fbb0",
@@ -484,8 +730,7 @@
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbDVUanVwLUlUTEdPMG10dTh5aVZLcGI2eExtQVZOYTFLanVjbWJDVWdVbmhYaE5FbEIya29OcTZ5dVFoeU9jekFtcG0wMFZwVkt3NHBlSUFXSHNPS1IxR3Azb0I5MmhNcjl4SHJBYkVFLWJCYTM1dVdSMkZSZnRob0czUmxpcXh6djFmUWFnekMxelFsOE9fZW93RGIzdVRybHJZY0ZJeFFVUnZYbDh3VXM1UFIyQkJjdnc0bVRVaE5FcHJGYkJ0S2RxUWFIWHp6Ql9mZExaZDVUbzg1RUozTENB?oc=5",
    "fecha": "2026-12-11T20:32:11+00:00",
    "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
-   "enriquecido": true
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
   },
   {
    "id": "nt-26d22fbbf84f",
@@ -805,6 +1050,17 @@
    "fecha": "2026-12-11T14:30:46+00:00",
    "resumen": "",
    "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
+  },
+  {
+   "id": "nt-049d1ee03542",
+   "titulo": "Salario mínimo en la ZLFN anotará nuevo récord, será el más alto en la historia del país",
+   "medio": "El Economista",
+   "categoria": "Gobierno e impacto económico",
+   "tema": "Empleo y salarios",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlA3SllRYXMzcTdKVHpGcWl5a2txSGtKYzY2alNFV0xyN2NjenJkc2k1RFAyck5JRDFIdDdhQ0YxY1V4ZFg1aHI2aF9hNUFmWG5leWlYd2lMQlBWbEJfR0g3WWM5UEM2OC1WNkFjY0t0RklsUHlDM1ZNcGZweUZQYWMzTUFVandmdWlFc1E0UlhNMm8zZ1l6SkVMbXhWS09DSEFmSnlpRGdFSUZITFdQYjUzNXAyM083eFBzN0w3VkVrVlRWVEl6UXNRT21LZDV0bUtRTkFkd09nZ9IB3wFBVV95cUxNbGd3R2tDS3ZlQVVLV294OU9Sb1dDOUVGRENwUW1uYU5qaFFiczlOUDJweXdNeGFCNkxZTU1pa1AtZXpxZW5sY09jdFJ6WXNZYjkyTW9URHpqNW9pckNRVEJiV1lIdGNjQ1FlbUktcDg3VFdGOHdSWjFCLUIxd1V0RDVBN0p6V2pKNEpEVk1KaEkyM1dWaG01dUFTdzBtUVNpSDFwdDROdDRWN2YtRExYVDl4Qm9EUlFPazdidnhqTTdwOGZUU091SndCRjVzaWVVV01jdXZwTTgtWnFtczBr?oc=5",
+   "fecha": "2026-12-11T14:05:00+00:00",
+   "resumen": "",
+   "impacto": "Más contratación implica más espacio de trabajo; cambios laborales pueden ajustar presupuestos de proyecto."
   },
   {
    "id": "nt-7b125a93e1c7",
@@ -1237,7 +1493,7 @@
   },
   {
    "id": "nt-65e346669ab9",
-   "titulo": "Jitomate subió de precio por el mal clima y mayor demanda de EU, explica Banxico",
+   "titulo": "Banxico explica por qué el precio del Jitomate subió a más de 100 pesos este diciembre 2027",
    "medio": "Expansión",
    "categoria": "Economía y política económica",
    "tema": "Tasas e inflación",
@@ -1280,12 +1536,12 @@
    "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
   },
   {
-   "id": "nt-6c6e0f763b1d",
+   "id": "nt-655273e1d1d5",
    "titulo": "Constructoras deberán elevar la productividad de sus albañiles ante el alza al salario mínimo en 2027",
    "medio": "Expansión",
    "categoria": "Gobierno e impacto económico",
    "tema": "Empleo y salarios",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUGZaTGh3OGxOVmx3RXBQWEpzLWU0OVZGaGRwc3VJZFMzU2ZJc2huSG1LdEpENmgxbzFFWG1rUThEOEx2ekxSN0l3TUpQWkxGYWl5VUxYWFVhWFJlSTFHdDI0LWh4My00X0NDWEFDT3l0bVFjbnN3cHk2Z3RZTFNHeDdvMVFBM0F3MkdwZklpUUFzYjQ0OFhiQV9UY3ZfNWpEVFpHMzJtcjAzS3MtUlHSAbsBQVVfeXFMUFl2d3VlTkI3VmVVbHBMcFpkVmUxSFdxcFc5SUtWVVhDSnA3UE15WjVsRkZDeUI1X0xfeUgtZHhaMHdadVliUmhRUndFaU1lX0VvNXlFbkQ2a3lwNUVEREVRMENiN0FYcWtULWdWdEgydldiSWFzMlFnbXIzbVRYRW1FcWtWM2UtTHhDNkN5VDVSTmllU1M1cjhWQzNWUUxQQm9Ddkp6UVRfX0xxN2JWRUJnRnFqaWNHREhhQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXZ3dWVOQjdWZVVscExwWmRWZTFIV3FwVzlJS1ZVWENKcDdQTXlaNWxGRkN5QjVfTF95SC1keFowd1p1WWJSaFFSd0VpTWVfRW81eUVuRDZreXA1RURERVEwQ2I3QVhxa1QtZ1Z0SDJ2V2JJYXMyUWdtcjNtVFhFbUVxa1YzZS1MeEM2Q3lUNVJOaWVTUzVyOFZDM1ZRTFBCb0N2SnpRVF9fTHE3YlZFQmdGcWppY0dESGFB0gG7AUFVX3lxTFBZdnd1ZU5CN1ZlVWxwTHBaZFZlMUhXcXBXOUlLVlVYQ0pwN1BNeVo1bEZGQ3lCNV9MX3lILWR4WjB3WnVZYlJoUVJ3RWlNZV9FbzV5RW5ENmt5cDVFRERFUTBDYjdBWHFrVC1nVnRIMnZXYklhczJRZ21yM21UWEVtRXFrVjNlLUx4QzZDeVQ1Uk5pZVNTNXI4VkMzVlFMUEJvQ3ZKelFUX19McTdiVkVCZ0ZxamljR0RIYUE?oc=5",
    "fecha": "2026-12-10T22:19:00+00:00",
    "resumen": "",
    "impacto": "Más contratación implica más espacio de trabajo; cambios laborales pueden ajustar presupuestos de proyecto."
@@ -1443,262 +1699,26 @@
    "fecha": "2026-12-10T19:58:23+00:00",
    "resumen": "",
    "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-ffd1546263c5",
-   "titulo": "Diputados avalan la reforma de gastos médicos, pero anuncian que realizarán \"adecuaciones\" en febrero",
-   "medio": "Expansión",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Leyes y regulación",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS296VW50bjY4RldMalF0eXBDQWYzQUp4N203dDZWeVFSdElfdnl0aVFRMkhWMktianFIUnVndHlnVVM0UFZCUmJjemZtaGtxbU9jaGRIMkRNM0thck1UbmtDaXRjZElycUZGamdOUGhMSThqbGFEeENBc2lkLTEweE1mQWRsNWRLMUlybDNNQzY4STFWdzBpeXJNMNIBqAFBVV95cUxPVlBCcmUwVmpUd2lRUkNqRldudVNEUnZBVzVtajJBZUV0WC1US0xhTkJybTZWSGRwVTF4TGpZWjVCSTBQSGVyUGJrbDJiRmVUNkRMaWIyUGtsN0xyaDI3MnVvMG1lc1p0cHRNdDJDUmI1a3pzM1lXUXBKN09JV0NqVGlWY08zSTFkZWJjNXV2ZFpnckprNV9seldkQ2wwNVdDV2twd2dTRWg?oc=5",
-   "fecha": "2026-12-10T19:49:00+00:00",
-   "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-a34d40dd510c",
-   "titulo": "La certeza jurídica es el motor para atraer inversiones, reconoce el presidente de la SCJN, Hugo Aguilar",
-   "medio": "El CEO",
-   "categoria": "CEOs, empresarios e industrias",
-   "tema": "Nearshoring e inversión",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX29kLU5IWlVFalBuejdrT0o4TU5MNEVXaklpTmppZExuUVRoaEJzRkZZN3FiempncVQ5M29EbkFvQldzUERscDFhczA3amE4emU0dGNpa3ZiWkg2YWItTWM3X0pVVXNxWG1GQmJVMnJiU2djYkY4blRlYlBUWFlqaHZ6S2FlTmNHcUhrN3pxY0hQa005eldiZjRrNmZSc2RSZ1E?oc=5",
-   "fecha": "2026-12-10T19:42:36+00:00",
-   "resumen": "",
-   "impacto": "Señal de empresas que llegan o crecen en el norte: futuras oficinas y sedes que necesitarán diseño corporativo."
-  },
-  {
-   "id": "nt-b75a47d44629",
-   "titulo": "Jensen Huang pierde sueldo y acciones por 189 mdd en Nvidia: qué pasará con su fortuna",
-   "medio": "El CEO",
-   "categoria": "Mercados, bolsa e inversión",
-   "tema": "Mercados",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjMyRDdxNUsta1Q3S0ZaR2pZQkI1a2dfRUM5c0QxTldIN1BTbTU2RHZ3T3NNQlJDVmVlRHZnbndKeVlrbTFTeFpXX3BwSHdMUnVFZTR6NW9UN0NzLUhrMGlWdnpxRkRBN0lIVFBRbHhpaVJCWHlpSFZLX2wxZXdRb3dhR1laZw?oc=5",
-   "fecha": "2026-12-10T19:42:17+00:00",
-   "resumen": "",
-   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos."
-  },
-  {
-   "id": "nt-0478f2c14967",
-   "titulo": "Nueva York avanza en ley que regulará a Amazon y protegerá a sus repartidores",
-   "medio": "Forbes México",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Leyes y regulación",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEJxRVVLNE1XUFhid1l3ZGVNRkx2UG1QVHNRekh5U1FfZFRFVUMyQlZnQkZnRmZhUVRYYV90b3ZRWmNCNVlzVmhYRGJwVTVmZ044UzY3c0ZzdVJ2RkQ5SXV6cEdKVmNwTjlZdVJiLW5VWk5rdUlRbEFIUVgxdGhRN3dGcm9zZlZydGtJdnkzc1pvZ0RvaWhiU0lvN0FBdTZESVE?oc=5",
-   "fecha": "2026-12-10T19:25:00+00:00",
-   "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-6ce99badebaa",
-   "titulo": "Dólar rebasa los 20 pesos mientras se reduce el margen entre la Fed y Banxico",
-   "medio": "Expansión",
-   "categoria": "Economía y política económica",
-   "tema": "Tipo de cambio",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeWI5QWt2UmMwZU12SWMzU0ljbl9IVFFOZFRNUGR4dTdsQ0FSNi1EYlZpLWlDZzc5ZDBtSmxCQ2lCeFQxd0tkVkhvcWFSYmp3elg2UXQwVXhkQXhGbC1NVUFLMWlmSlQtQ0VmN2RGOXFoaDlmSlI4YUh3RzMyRlBlSFdGVl84Q0dyUXQ3Tmctd0pwbTBR0gGiAUFVX3lxTFBocGJ1U1UwQlRrc2ZycjZ1ZUJJZGJfam9Ec1VrbkUtRUtodXR6NHJXQmRLSnBMWHR3cHpKTXl2YUx2Y1doZUw1TEFqRll6c0xwVkVDRDg2LTlIZ0tNdzVqQVNWMTVBVnlwSHFOcVlqaWZSVzltZTZxaTlkbldvV2JKWHI1WnBUQ2pRRmZqanUzTGk2Qi1wdzRHUmtjcWU3amhDQQ?oc=5",
-   "fecha": "2026-12-10T18:56:00+00:00",
-   "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
-  },
-  {
-   "id": "nt-15967f6bd4b4",
-   "titulo": "‘No se van a salir con la suya’: Ricardo Monreal dice que reforma a aseguradoras se aprobará",
-   "medio": "El Financiero",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Leyes y regulación",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMm1VZmtFQjNldldBRzVIOFBLMFE2dFVNNHIxN3NlTTAwbGo2a1dMdU9SWl9lYW1Nb2RWXzhpQ1BOc3U5TWZMMnJDNDZTTmFYM1BwdUJVMDh5RC14TWRIMkZUUXVZYWFHV2llR1hVV3pVbElZR3FIOExkYV9kaTU1dF9XTGF6QWdpeHJlTzVIU2NITHN0Mk9hWDJWSXFWQnA1UHRiNGVBNmxMVTU5UWpNR01jZkk2MG9OYjVlYnYzbjllbktralpRbVBsYXdsdE43T3p4czBaZ3VxQQ?oc=5",
-   "fecha": "2026-12-10T18:29:55+00:00",
-   "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-eb10cb49be0c",
-   "titulo": "Flō Networks supera a Tomás Milmo y ofrece 11,100 mdp por acciones de Axtel",
-   "medio": "Expansión",
-   "categoria": "Mercados, bolsa e inversión",
-   "tema": "Mercados",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQREtvT2VReGh2dTk2X01wS1BraG9GLUVIYzAweEdNWmJiRVNvLTl0eTVfN1hmTEx2LUE3VjMxMHAzcjdIRUJLenlscUtJVGZfSVBLc1Azc2cxVzVLcE9BNkxVRFZ2V2lJQmlzS1JubUxFSHdtZWRWXzJmaXZVQVV5RnIwUm0yeE9FaFJfUEo2SW5oV0t0N0dhadIBpgFBVV95cUxQRlFSeXVRS3ZCRjV5akxvZ2FwNkZaT01ZbTdhWDVZTkFJLV9ucUJ5NWpaLUJNZnFrWWtwd0JEUDFtMHFMY0NrQ1ZjaVRJTnZfSmF0MnIzWXpRZ2Q4N1V5QmZId1M2NG1aaEtPQzdob0tNUXlVLW5CZThnUUJnWnBEZk02ZjIzMWRxZnFYY05vSkRhdmxTR1lOR0dYdHFzcXY1Z1hEX1Fn?oc=5",
-   "fecha": "2026-12-10T18:20:00+00:00",
-   "resumen": "",
-   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos."
-  },
-  {
-   "id": "nt-4cc1c8ba5c7f",
-   "titulo": "Deuda de Pemex: Gobierno absorbería sus vencimientos hasta 2029, estima S&P",
-   "medio": "El CEO",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Energía y servicios",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWXZpNGNXZHk2OUJmUXlpZy0wZkh2b2VKbTdlZnBQRm9iM3VtSjRNeHVmZDZjTHVVOGRkN2loLTZjTU96OEd6dkdzcEFabFo5OXloMlB0YjJza0xYdmdDVkpuRmlMVVNDX2lqVE01UXJORElJYXVrRV93eWlZRGVYYnVUVF9TU243aE0xMkhLaFRmMnZEV2l2ZXV0bW9ydFJRUzdvLU14N1RFSWpU?oc=5",
-   "fecha": "2026-12-10T18:07:40+00:00",
-   "resumen": "",
-   "impacto": "Influye en dónde deciden instalarse las plantas y sus oficinas administrativas."
-  },
-  {
-   "id": "nt-6004b4518ead",
-   "titulo": "Activos de sofipos se desploman más de 50% por la salida de Nu, afirma Banxico",
-   "medio": "El CEO",
-   "categoria": "Economía y política económica",
-   "tema": "Tasas e inflación",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmlOdXFidEdQdlhGTDYyakgwdUdXNjF6R2VFV3NuZ3lIZXllTjdMX0ttVlpBcktreXVqY3UteFhMNlNpMUs2eEFJUnQ1dFJURUJaZ1dsaDc5b2VyUk9ncUNEOV9rU1ZSSmdROGpLTjBHR1cyNnhJYmp1ZU9UaVFPSUdqVlhqbnBHN0tra0Rn?oc=5",
-   "fecha": "2026-12-10T18:07:35+00:00",
-   "resumen": "",
-   "impacto": "Las tasas y la inflación afectan el costo del crédito y la decisión de las empresas de arrancar o posponer obras y remodelaciones."
-  },
-  {
-   "id": "nt-fcdbc415a3c2",
-   "titulo": "GML invierte 1,840 millones pesos en planta de JAC en Hidalgo para centro de autos eléctricos",
-   "medio": "El Economista",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Energía y servicios",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTGZMbzRiWkxLUGR3YnhGRFNzaXZ3UUgzdnhGdW9Jb0VZSHJ1R0JIeE12eWVWekVwUFQ2NlFxa0xMUGIzMzRjR0hxdE9sdVlyOWhxd2g2R00zemcxaDlPeXBjQ1Q5S25mLUh1aTJzUi1OXzFlMDRRZzRMeW0wQ0stUmk3LU5WbXplOGFDSzBoczNnQi1XcjN5QjQ0MGxiZE9PUkdLYTZsRXFxdGJiU3VzMjdZRmpMQjVhVnhFcjJBakFMa2pLTE9Va09XYXdfTVVaaGhNMHVB0gHWAUFVX3lxTE1MZkxvNGJaTEtQZHdieEZEU3NpdndRSDN2eEZ1b0lvRVlIcnVHQkh4TXZ5ZVZ6RXBQVDY2UXFrTExQYjMzNGNHSHF0T2x1WXI5aHF3aDZHTTN6ZzFoOU95cGNDVDlLbmYtSHVpMnNSLU5fMWUwNFFnNEx5bTBDSy1SaTctTlZtemU4YUNLMGhzM2dCLVdyM3lCNDQwbGJkT09SR0thNmxFcXF0YmJTdXMyN1lGakxCNWFWeEVyMkFqQUxraktMT1VrT1dhd19NVVpoaE0wdUE?oc=5",
-   "fecha": "2026-12-10T18:04:25+00:00",
-   "resumen": "",
-   "impacto": "Influye en dónde deciden instalarse las plantas y sus oficinas administrativas."
-  },
-  {
-   "id": "nt-62ef52453e2a",
-   "titulo": "Reforma a seguros médicos: cambios del Senado en urgencias y supervisión de Condusef",
-   "medio": "Expansión",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Leyes y regulación",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYmtMOXFfS0JyaHhFUzRweXBzQVAxZnFzcEMxZFgwaGtzYzgxX2FKdTU3Yll2c1ZfWWltQUFpYUMzN21rOEd2dWpZZFdoZjhKNExoT0RXckgwTVRsbW10M0l1aHU4aWFoRllzbmxCWHRHcG9GTGkySG1NQU9CUHN5d2xpTmJXUFVaa0o5eUZlNG7SAZ4BQVVfeXFMUHdBUTRud05Oc21xaDgzRTNVWUExa3prNjFic2lqVnN6VEVDb09wbEU3YnE2NFMzRHN0bmtkTEZrS2s5TWFSTGM0MmM0SW5oV1RLdWhIOUU4Q2IyZXNoR0pQaGttYTljMlpUSXphajY2Tl80TG9FZkJfeUJaM0E4eDE4MWg2R1pmWHdqZjBna29IQmowN0dLRWpPWmNRbmc?oc=5",
-   "fecha": "2026-12-10T18:01:00+00:00",
-   "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-af971e94aba1",
-   "titulo": "Senado modifica reforma a seguros: cambios en transparencia",
-   "medio": "El Economista",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Leyes y regulación",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSF8ybjA4a3dEZGt2OUlucHB2aS1jQ1ZhdGZJYXg1aU1lSkY3NnM5YW94X0R3cUs5aHNNYUhUSVpocmpJMl9HMjBsSkpDMFBBT2FrZ0l2T1NVRnAzS24wNU90dVlpTldEaXVjNEtRWnJkbjB2MDJXT3U4YXhEODhfSzdUWGQ4alEyQ05sT1JLMDZ0dHJIVTQtMnNLVGl3Wi1xX0VveVVBVFZRcXFoUkNDa1ZZb9IBuAFBVV95cUxOeVA4X1RVRW9wclRrcTlYUzkxa2t5Z3pzdm5TbmtXN1Z3NlJSd3NsNDFFejlubnczOHRaSUNkeEhyQjlIYTk5LXBEUm5wMHlWMkVaOEFLQ01paXd3OEVIaG9yQk1jQkUtczBaSk9ldEJraXhyZExHU2JHcTRPM3o2SlR0dXRJSDRGNV9WOE5xWEZsWk9MUUU0WjNuVEw0aWlDMmpyUkw2aUR2aVZhY0ZTQmdoM1FTcXRY?oc=5",
-   "fecha": "2026-12-10T17:40:33+00:00",
-   "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-31c62518b799",
-   "titulo": "Peso mexicano y otras monedas de latinoamérica pierden ante el dólar hacia el cierre de 2026",
-   "medio": "El Financiero",
-   "categoria": "Economía y política económica",
-   "tema": "Tipo de cambio",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVVlsU0RQenpqSE85WlZSS3FSM2hUSDVJMm94c1JWSWNtMXBMWkxxampUaGNvTElfVGIzbWNuWUxneWV6a2N1UUJLOFBubkUwNWZXYnQ1WG9WMGdMWTdfV2tkU3Z4cDhKNnk1enFuNEx1Q1FadExFTG11OUpoWWhiMWpmZUl5NVI0OURfZnRYVjR0MzZnb21CNk1qeVgzajZwTG1GRGxrNHRJTEptVDg1SnBjeWVVYnJvSGFCZWZaeXY3bUI4WkdFSVQzMVk1enFONzZQakowOS14RDJHb0E?oc=5",
-   "fecha": "2026-12-10T17:34:50+00:00",
-   "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
-  },
-  {
-   "id": "nt-0239b5f9d2a5",
-   "titulo": "¿Cómo prepararse para los pagos electrónicos que exige la Ley de Economía Digital?",
-   "medio": "El Economista",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Leyes y regulación",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb2JFN0prckNzMmxlWExYb1dHbVQxN0V1cEczV1pLUmZ2Uk1XNE9yZVhSSWtjZFJnU1Jwa3NKSENEZXQ5alU0OGlfc2l5OHFPMUhVWDBMWmhwVlpvQjIwT0NpQ3o2NDZaQTdBTGVuck5PNk1FUERmZ0xQOC1zUUJPTHdnWkowYkp1ZHZaLVlzMzNrZXMyVEhuM2NEU1BuUjVCQ3pRZ1o0TFNvU2dnUWVzazVKMEY2blgxeVh3YlcyODRyeVR3T0JZ0gHMAUFVX3lxTE8xdHpBbnAyNU5wbUw5aTN5cXpRczhJMWMtOHNIaE1sQllhRjdkc0U3Z2JsMjU4T0gtdzlVb2dyMDAzcTlETzEybHJXNk5rTEc5S1dfajRXbGtvMFVXa0h2X0E5Wko4Vk1qUC1WVHVGVEtFeWNzaFFKdng5YmJvMkZMdnh6Z0pTZC1DaGgtTUtDTm9rZ21DVXYtVEpPNXE1YW1kT04xM1RyaUxqQUMwYWtlbWdxWXJxRXFGQTdmaVliZllSenhGTnBPeF9ERw?oc=5",
-   "fecha": "2026-12-10T16:55:00+00:00",
-   "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-2d8ed18b2c48",
-   "titulo": "Claudia Sheinbaum propone acuerdo tipo PACIC para frenar alza de seguros médicos; abre puerta a otra reforma",
-   "medio": "El CEO",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Leyes y regulación",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM0FfRThJWHBBUkkxVXpmdUZPQWVUX3E5cXc3WE5RakdSdUxaT2NDTmluQ3dvWm5WTmRpMkhvX0x2QW1xUklMZFA0bU9hYlEwZ3RwQWRfanI5aXRZX2dFUzAtQ3B4UTl0eG5vS3BXRno3Y3ZSMERUSUZiQjNkcE03TEIzNWxaNkNFS2NZb0JLMC1jbnlRTk5DY21sS2t5S2hMREE?oc=5",
-   "fecha": "2026-12-10T16:47:39+00:00",
-   "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-1d32c542274d",
-   "titulo": "Concluye plan de reparación laboral en Minera Peñasquito bajo el T-MEC",
-   "medio": "El Economista",
-   "categoria": "Economía mexicana e internacional",
-   "tema": "Comercio exterior y aranceles",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzdFTVFVd3BjbzIwdUEtSTJITy16NEppNEQwaURaRjRZMktFLVgwOFRhc3o0RWg2Ul9tUjRkMkU1N3p5RjYxMUhNSXdTSXIwVkZTMFphU0pKYk0wcTNYRTRvWWNDNFBWT2ExajZlZWNILXZ5aUVrSVRUZXp1OHYxYXVNcjJTMUVwTzU4M0V6YlFJU2EzZjJNWVZ2Vk9xR053OV9RWG9qYlBPcWd6STlGREIwV3k4RHJ0RkHSAb8BQVVfeXFMTjhRYnlvTmlNcUtmMWZ4WmxFdDQ2eDlrMU9HN2NpRGM3bUFNMW9jZTRxYTlPMkVMaE1jX1NJTE9wWlRjM3FrVnpCWl9lTTdyMEFiYkE3dDVhX2M1WWlkQzJpX1Q5M3RuRmF0Z3dMVjczbFBnVURQMThYejF3Ym5pcnFTM0FjblcxYUlFUmtyY05iT1hnWEU0TXpHTnhDbmJMbUlOWHoxaU1KenotOTE0NU5JMWVwQ3dUdEdVck5PRTQ?oc=5",
-   "fecha": "2026-12-10T16:25:38+00:00",
-   "resumen": "",
-   "impacto": "Cambia el costo de materiales importados y el ritmo de inversión industrial, con efecto en oficinas de plantas nuevas."
-  },
-  {
-   "id": "nt-5bac06bc6252",
-   "titulo": "Wall Street retrocede tras anuncio de la Fed; Nvidia sigue cayendo pese a cumplir con reporte clave",
-   "medio": "El Economista",
-   "categoria": "Mercados, bolsa e inversión",
-   "tema": "Mercados",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVlJ1RGZ0ZFlYenhoLVE0UEtHSGtzNlRpUHhrSkVLYkZTUFBLT0Q5RXdqY2pKcDhGX1czS25JRWhiOWFaQTZQcUpfc0ZFQ25qMFNyUDZsdjdxWHYwTjZhZHdNUzJUREVNM2NHMHRtbTdTTEF3MXpHSnhtUm1qS1BxczRFYW9UWDJ6NG4wN1hFSXo3QkE1RGhPbTBxaTBXbWQxOTFCenpscmxzN2RoaF81TFd6OTVrU3NUT2NWMTBTV0s2MlFPX3JzMy1jU3I0aDhmUGNqYnQyeXhPZG_SAeABQVVfeXFMUDNhUDR2Qjd2WnBGRTJXcUd3SFRiWnR6bDlMT0R4QlVZRFdOc1IzUkR0NHJVaVBtQWZYelJ1LVFEQkRMYU13WWkzN3gtSlR0RWtJcVhVTndvWUVqR1pwT1c3eS1WWHVpUVZmY1ZSdjNQZkFPT0NTREk5ZklXWVRSRDhBZnV6OE16d3h3alVrZ0g5VV9MeWZkc0Z1cWw5UDhTY0N4dlRKaVZiNE9xVjZDUUc1RXJ5MTRUdGJrOF9GemZmOG5Nem5tcnNLLUZkNVV3TkJQT1BXazNJTnBPOGZ3Sms?oc=5",
-   "fecha": "2026-12-10T16:17:57+00:00",
-   "resumen": "",
-   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos."
-  },
-  {
-   "id": "nt-99812eb85ec4",
-   "titulo": "Sheinbaum ve insuficiente reforma a aseguradoras",
-   "medio": "Expansión",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Leyes y regulación",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSExqVFhyZ2t2Rl9kVmczb09RYUNaWW9XblJNbDFrMmlPWExtVDRSMXptRFlLNmdBb0Y2Xy1JYzZESkdhZ2t3cmZXWGhKb0UzX1hUYjlpMkNJbkdQb2w5UmFuejN1aTNyY3pBRjZfSGpfMFNtZ05qTUVsNnVJa2x2ZkhYSEZYYkZVbkF5Q2pNTkZnOTJqZ1pYems1WXNKM1ZxeFBr0gGwAUFVX3lxTFBwUE5WeXBxMkhNejhFX1VxVGtBdFZqZ3BJaWVOaFNqSTNUc3lQS1BVY3VQMEh6WVN2eHFQSmVIWVh5dWRPTld6ZFhtVFNxY05GenUyS0RocXNWblRua0RFMlVnYU1QTEFVczlPTEhBNUE2bC1UWEFsNElxZXpNVTJuai1iZEhmeTJad29ENTE4Zlh3Y01mZjBtVkxvWnV2eWdIM3BUc2xyMTJMTGtmV3k5?oc=5",
-   "fecha": "2026-12-10T16:09:00+00:00",
-   "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-73a2f0eb56ee",
-   "titulo": "Inflación en EU se moderó ligeramente en noviembre, pero sigue siendo obstinadamente alta",
-   "medio": "Forbes México",
-   "categoria": "Economía y política económica",
-   "tema": "Tasas e inflación",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORnFRaTNXQmV2VHE5TFA0Z21nX0lfdlNlR2dLQjV2YVNjR1Y3STlRTGFYOWtpNGNkZjlmVk1ka2ZmRlRDYnVZZ2R5NzY4NEYtMG1kQ2dYaHk0R0xyZ2FqVmx3bWVjd2Uya1NYbjI5bXg3eXVsampfdXhhUm9Ubm9saDhhMURBZl80Wl9ERzFqVDV3YlFvVTVKYkI4amZobUs4dEN3ODJuTHdxTk9hMmJMSw?oc=5",
-   "fecha": "2026-12-10T16:04:00+00:00",
-   "resumen": "",
-   "impacto": "Las tasas y la inflación afectan el costo del crédito y la decisión de las empresas de arrancar o posponer obras y remodelaciones."
-  },
-  {
-   "id": "nt-11f3406cd874",
-   "titulo": "Quaker impulsa iniciativa para contribuir al desarrollo infantil en comunidades",
-   "medio": "El Economista",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Leyes y regulación",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeU5DbzhNbkJDU3hXOU9pa2FpY1FKTnVzc1JhRkluZ2NDRUtPZVZyTU9BdVR0UjJTYmVISUlWdjdUQXhqVmJ2T3VxTXVQVXZ3VFdTWTlfVllHZzZGSVF5OTJLekJ0alRFbmxlYU0wU1ZldHJ1eUJUZWxhSmxuT3ZpUWtVMk15Y2Itc25fWG1ISUZKTFdzengzNGdmVDZyMUZyVGVZeEJabENsOWtNQ2RJdDZxcnpVMHBaWWdsSURKY3Uxd0Y1OWVzR2Zvbnh0VUt3MmfSAdcBQVVfeXFMTmh1Mll0b2FhdElVRWl3UmxpRHZqSUhZZWlfRVNaNEZLSzhOLVItWDlXWUNVWTdvM3FnRk9NZHRqSXFQUjZkemRkaDg2V0lQWjd3N2d5OWQtR2hVVEdRUzhOZUd0RnYxVjVhM2Fkcko1X1h2S0E4NWQ5SThqUmVfdTUybVY3VE5IRGtleElqV2tKN1MzX2xPWElWMVJoNVdFUkJJaVZoVHZoejRLeHJIZDZVY01lN1VjdURDak5Nbm42QXhBSkJZQnhyd3AxWjV1OWRxZXcyM0U?oc=5",
-   "fecha": "2026-12-10T16:00:00+00:00",
-   "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-826ff96d86d7",
-   "titulo": "Inflación de Estados Unidos disminuye en noviembre, aunque no sería suficiente para evitar un alza de tasas",
-   "medio": "El CEO",
-   "categoria": "Economía y política económica",
-   "tema": "Tasas e inflación",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmcyMXRrZFdqOW1pUG5ITWk3SlpTZ0NIQzlIZm51QTBQaGxFWTdxOHFQRXB3QkJrc2hKYjZfWlFQYXF2ZUNzV1NrbWQ2ZUdWZlFlWFZsT1RNU05EejhKak9Tb0FueXNDb0N3STgxa1V2a0x5MjVqTjBFcG1aNjVmSHZBdW9melptN19pVmJPN1U2SjBLUWM5ZkZUdw?oc=5",
-   "fecha": "2026-12-10T15:47:20+00:00",
-   "resumen": "",
-   "impacto": "Las tasas y la inflación afectan el costo del crédito y la decisión de las empresas de arrancar o posponer obras y remodelaciones."
-  },
-  {
-   "id": "nt-cfe15b4d6791",
-   "titulo": "El peso se recupera y Wall Street cae ante la Fed y temores por la IA",
-   "medio": "Expansión",
-   "categoria": "Mercados, bolsa e inversión",
-   "tema": "Mercados",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSmYxSWhqT2xERlJrdnNCMWhycGllRGs1SlhJSkFzVkJmbzRmS3JkOTA4RldlVVQxUDVBMk5QaDI5cndWN2VoRkhpbW96U0E4cGh1UkI5TTNocTlFTlZRR0F1T0R5LUx6c1l5ckdWQTZKU2dzNnhZVmhVQjRnQ3Qta0EtYUpFWi1aWmdwMXhPdGpUSGs2a3pr0gGkAUFVX3lxTE9VM1dGTEd4TTl4T3dNVUNITl9PQks4RFZUWld0UTNxYmthMVM3d0hSYjA5ZTVYU2FGZHA2cTZXaFA3MGNudDlsUHZaWmUydTFmbV9GZ25jc3FfRnc3dG9xc3ZwejFtSlBRLVFDUGtIcUNmRXdsNkYydEY1R1Z0djdrWThHUjJ2czBOMVhkQk5vTGZDc1pyM2ZTMnhqU3JTRWU1RnF3?oc=5",
-   "fecha": "2026-12-10T15:47:00+00:00",
-   "resumen": "",
-   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos."
-  },
-  {
-   "id": "nt-091d0f03b13e",
-   "titulo": "Sheinbaum ve positiva reforma a seguros de gastos médicos, pero admite que podría ser insuficiente",
-   "medio": "El Economista",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Leyes y regulación",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLTdXWDFod1J1a1FIaXFRRzlYbW8tQ1NfakVCX3RBTEFlUUE0WkdaRFBvREcyR3dzRmVYTHlsQUhGc2lxazJiNndWWGVMTEM1VkRvT1pUOTJyQnNSUDIxOHh2WmVwdUtNWmxhUzJyblF6cVNHNDMxTWh5alhfOWxZSm1zQko4WnIxTFd0cmZTcy1pV0JnR0hBdW9LN05TSjZQcDBtQkNLbjl4YzU2WEhxRGcxczhFVDE3ckFFZ1ZZbVRNczJLaEUyZEYwNzRueXPSAdQBQVVfeXFMTnAycXFBZDh5LW9iNGdWNk5qZ2lnLWREM3pmd3RoeFVKMENwNjJEZHl3TnBxTDkwRFBPb2M3aG81MkxUbno0LVV1Z1pBUHIzNzZJUVBWYXkzVkdTWllfa2RTeExBMnJNVEVuZzczeUJUZ0gxZWREVHRjTU9lSjRYZDlOVTNiTUF2dTl0OW5KNm5rdGdZWU5SWkpmZUJOWVA5MGlldzJURFA1dl8tTWh2V2Nna2Jrd0RiYVJtWG1Mam8yQVdNWEU1R0pTQ2FfSGd2T1kydkg?oc=5",
-   "fecha": "2026-12-10T15:34:02+00:00",
-   "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
   }
  ],
  "items": [
+  {
+   "id": "op-34e3d1d0e533",
+   "empresa": "Semarnat Inicia Construcción de Planta Desaladora",
+   "titulo": "Semarnat Inicia Construcción de Planta Desaladora para Abastecer Agua a 59 Mil Personas en Baja California",
+   "estado": "Baja California",
+   "ciudad": "",
+   "tipo": "Industrial",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Permiso de construcción",
+   "fuente": "Diario CAMBIO22",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0dYc0IxZlZhcE5iWHluSlFaenFDM0VzTDJXUHhrLWJGYUp6d3NaRHV5dW16dmVzX3BtNkgxaVVLRnYyNW1nRDhmMHg3SnBPQ1VaaDZENEQ4OVdrZWFhcDk0clJNT00tdlBvOEFGamZCTjBsRmdIdWRRZGpzampOdTlPS0tiS3NTd0VDcGoteWp6LXBDcXN2VlgtVVZBZGtRcURJdzd6WTFhU2xJaVc2SFZvMGNIVmlXUHQwRWNkbnlsMTJZN1dVeXVuVmNvQQ?oc=5",
+   "fecha": "2026-12-13T17:24:02+00:00",
+   "resumen": "Semarnat Inicia Construcción de Planta Desaladora para Abastecer Agua a 59 Mil Personas en Baja California",
+   "bono": 0,
+   "enriquecido": true,
+   "prioridad": 63
+  },
   {
    "id": "op-adc6568cbe26",
    "empresa": "Equipa DIF",
@@ -1714,7 +1734,7 @@
    "resumen": "Equipa DIF estatal cocinas de 133 escuelas de Coahuila con inversión de 6 mdp",
    "bono": 5,
    "enriquecido": true,
-   "prioridad": 66
+   "prioridad": 63
   },
   {
    "id": "op-03e193dd8090",
@@ -1731,24 +1751,7 @@
    "resumen": "Volvo levanta en Nuevo León su planta más grande con inversión de 700 mdd",
    "bono": 8,
    "enriquecido": true,
-   "prioridad": 66
-  },
-  {
-   "id": "op-589b7632bcba",
-   "empresa": "",
-   "titulo": "El alcalde de Saltillo, Javier Díaz González, en compañía de autoridades estatales, puso en marcha la construcción de una techumbre en la escuela primaria Adolfo López Mateos, de la colonia Isabel Amalia, como parte del programa “100 Techumbres Escolares para Coahuila”, que se realiza con el impulso del gobernador Manolo Jiménez Salinas. Díaz González comentó que, gracias a ese apoyo, en Saltillo se construirán 21 techumbres en igual número de planteles educativos, para beneficiar a miles de estudiantes desde el nivel básico hasta el superior.",
-   "estado": "Coahuila",
-   "ciudad": "Saltillo",
-   "tipo": "Escuela",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Permiso de construcción",
-   "fuente": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbi0teVNYVHZqNFRkNGRid2wtd0o0TWhGQnZjX0tRN1VqZW5PS1VsVkVfVGJyd05qQjBmMFNXbm81YVlJTU5jMHFwRm1wRWY1bC1aMlJ5REM4MnR1am53UUZWNEVUWHg3V3NLano0QVNQbGhIMkNZMXlxSzBBeVhENHNRSzJvLUY0b3NOYUxYcERPaHhQUzgzbXZsUFpabUJhMExtMV9WYTR2QXdfRmEwaXB4aFJpbGxBSGVOZ0FFek9KZ1lpMUJRVU44UW1RR2VIWWNUU1BCdExSN003V0NoT2Y0UFhsdjB6ZmJranI0d0xmM0tPd1RFMHRTUmN3QQ?oc=5",
-   "fecha": "2026-12-12T00:43:02+00:00",
-   "resumen": "El alcalde de Saltillo, Javier Díaz González, en compañía de autoridades estatales, puso en marcha la construcción de una techumbre en la escuela primaria Adolfo López Mateos, de la colonia Isabel Amalia, como parte del programa “100 Techumbres Escolares para Coahuila”, que se realiza con el impulso del gobernador Manolo Jiménez Salinas. Díaz González comentó que, gracias a ese apoyo, en Saltillo se construirán 21 techumbres en igual número de planteles educativos, para beneficiar a miles de estudiantes desde el nivel básico hasta el superior.",
-   "bono": 0,
-   "enriquecido": true,
-   "prioridad": 60
+   "prioridad": 63
   },
   {
    "id": "op-edaa84fd5b34",
@@ -1817,6 +1820,23 @@
    "bono": 3,
    "enriquecido": true,
    "prioridad": 58
+  },
+  {
+   "id": "op-589b7632bcba",
+   "empresa": "",
+   "titulo": "El alcalde de Saltillo, Javier Díaz González, en compañía de autoridades estatales, puso en marcha la construcción de una techumbre en la escuela primaria Adolfo López Mateos, de la colonia Isabel Amalia, como parte del programa “100 Techumbres Escolares para Coahuila”, que se realiza con el impulso del gobernador Manolo Jiménez Salinas. Díaz González comentó que, gracias a ese apoyo, en Saltillo se construirán 21 techumbres en igual número de planteles educativos, para beneficiar a miles de estudiantes desde el nivel básico hasta el superior.",
+   "estado": "Coahuila",
+   "ciudad": "Saltillo",
+   "tipo": "Escuela",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Permiso de construcción",
+   "fuente": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbi0teVNYVHZqNFRkNGRid2wtd0o0TWhGQnZjX0tRN1VqZW5PS1VsVkVfVGJyd05qQjBmMFNXbm81YVlJTU5jMHFwRm1wRWY1bC1aMlJ5REM4MnR1am53UUZWNEVUWHg3V3NLano0QVNQbGhIMkNZMXlxSzBBeVhENHNRSzJvLUY0b3NOYUxYcERPaHhQUzgzbXZsUFpabUJhMExtMV9WYTR2QXdfRmEwaXB4aFJpbGxBSGVOZ0FFek9KZ1lpMUJRVU44UW1RR2VIWWNUU1BCdExSN003V0NoT2Y0UFhsdjB6ZmJranI0d0xmM0tPd1RFMHRTUmN3QQ?oc=5",
+   "fecha": "2026-12-12T00:43:02+00:00",
+   "resumen": "El alcalde de Saltillo, Javier Díaz González, en compañía de autoridades estatales, puso en marcha la construcción de una techumbre en la escuela primaria Adolfo López Mateos, de la colonia Isabel Amalia, como parte del programa “100 Techumbres Escolares para Coahuila”, que se realiza con el impulso del gobernador Manolo Jiménez Salinas. Díaz González comentó que, gracias a ese apoyo, en Saltillo se construirán 21 techumbres en igual número de planteles educativos, para beneficiar a miles de estudiantes desde el nivel básico hasta el superior.",
+   "bono": 0,
+   "enriquecido": true,
+   "prioridad": 57
   },
   {
    "id": "op-66e9b04ea095",
@@ -2074,6 +2094,23 @@
    "prioridad": 56
   },
   {
+   "id": "op-25385eba554d",
+   "empresa": "",
+   "titulo": "En Zacatecas, presidenta anuncia ampliación del nuevo campus de la Universidad Nacional Rosario Castellanos para 10 mil jóvenes",
+   "estado": "Zacatecas",
+   "ciudad": "",
+   "tipo": "Escuela",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Nearshoring / inversión",
+   "fuente": "Gob MX",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZ1llQ1dhWThJcXBONjlJTnZobjRLMjkwcklQMC1uWnNKbl81ZWNBYUxwejBqeGNhVC14TmFhNC0yUnZlYVJmNWp6aGU4b3U0ejRBYktBbm1wSjRGejFiVXBBRmx3MnIwWndNM3VLTHRYOWlORXN2bUFhXzZXb2N2aWFxT1ZMZWNyTWpYaHlBRVplTThLRkpxemZwTWxWcmFpWVZUSmgxRWJkY1dnLUktLXFQSzc5TDB6NS1ENWhyYVVxWW5waWIxZHF0ZXM0dVFYSmVzUmxvVFlJQlRnaXZaS19DWkVIc1lZY0ZtdkxuZTVFdTdEN3BlNE90UU5VRHlTNndpQkd2OA?oc=5",
+   "fecha": "2026-12-11T15:50:00+00:00",
+   "resumen": "En Zacatecas, presidenta anuncia ampliación del nuevo campus de la Universidad Nacional Rosario Castellanos para 10 mil jóvenes",
+   "bono": 0,
+   "enriquecido": true,
+   "prioridad": 55
+  },
+  {
    "id": "op-ef4b5a69894d",
    "empresa": "",
    "titulo": "Inauguran Escuela Ford 213 en Mexicali",
@@ -2120,23 +2157,6 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN1ZYTVJMcVh0c1hIbUF4X3IxWTJGMGVTNXZnQU1HdzNNLVEyVW5Ya1dGekhqVDVGaU1VdUIxeG5VbURpUjE3VkRqM25UX1EtU2RxbFk5dVZYMkNwM1oxRDJZVGVERVYwblNNN2lmSUdQSWpXbFV1Sk00UmVWckhQQTd1TExYMzJPRVR0THgzOGpROUIxUTU3ZGM0X2F1OHZWOFpoUHRSc2tXbmI2QnRzdUlodi1NWHd6azJhS010VjBMcEtPY2dsck13?oc=5",
    "fecha": "2026-12-07T06:23:02+00:00",
    "resumen": "IT-ANÁLISIS: Volvo inaugura planta para fabricación de tractocamiones en Nuevo León",
-   "bono": 3,
-   "enriquecido": true,
-   "prioridad": 55
-  },
-  {
-   "id": "op-67101f6a6479",
-   "empresa": "Volvo y Mack",
-   "titulo": "Volvo y Mack fortalecen su producción en Norteamérica con nueva planta en Nuevo León",
-   "estado": "Nuevo León",
-   "ciudad": "",
-   "tipo": "Industrial",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Nearshoring / inversión",
-   "fuente": "Radio Fórmula",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORHZZNHdiWTU3YkdaSWN4U09XX3k5S3pNbDZoTEl5MXdiUi00U1BXSkZiQmVTby1hc3I4OWNtR3dSTThwX2NEVFIzd2FfZW9qNXltMWdlOWtWaXNrR3JwMFlFZ2RrbzRJZDZpMm9YazNzM3lEUEZpUzFWa3VXOVNNX3BOci1VUmZOcGh3bGNZVU1YNy1GQnFBS3FlZE0yVTAxdnQwMkoxNzVzclZ5TzA2VnlwbzVkczR3QTJoSTBtb1BrQkFueEp6ZGJSNWxSU0lLV0h4WnRuYjHSAd4BQVVfeXFMT0J0cC1ieHoxa0tTVUdpN3MtYWlfWHA4Z0hVbHduSjlDeXFRZ1h3RTc2cVVIQUZaTENWMl9vcWl6RnI4Q3NGeERGeFR0WW5fTEh0VVVyZUEzbjk1LUNpd2NIT1RxczgzOVZJaldRRU9ONS1GR0JjM0VjVUZmS0tJcEhxeGJ2YUNKd21MM2hoTXQ4V0hvNnFtbG5SbHNPRGNJaHhPb0tRWnZ6STE2ajRoamkxTHpoaG1JMFdZM3JmaXpFMHlHSzk0VGZGVWNlOEx4MTYwRk9TWFhMT2ZCQnVR?oc=5",
-   "fecha": "2026-12-06T23:28:33+00:00",
-   "resumen": "Volvo y Mack fortalecen su producción en Norteamérica con nueva planta en Nuevo León",
    "bono": 3,
    "enriquecido": true,
    "prioridad": 55
@@ -2359,6 +2379,23 @@
    "fecha": "2026-12-07T15:55:46+00:00",
    "resumen": "Abrirán semestre en escuela de enfermería del DIF Torreón",
    "bono": 0,
+   "enriquecido": true,
+   "prioridad": 52
+  },
+  {
+   "id": "op-67101f6a6479",
+   "empresa": "Volvo y Mack",
+   "titulo": "Volvo y Mack fortalecen su producción en Norteamérica con nueva planta en Nuevo León",
+   "estado": "Nuevo León",
+   "ciudad": "",
+   "tipo": "Industrial",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Nearshoring / inversión",
+   "fuente": "Radio Fórmula",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORHZZNHdiWTU3YkdaSWN4U09XX3k5S3pNbDZoTEl5MXdiUi00U1BXSkZiQmVTby1hc3I4OWNtR3dSTThwX2NEVFIzd2FfZW9qNXltMWdlOWtWaXNrR3JwMFlFZ2RrbzRJZDZpMm9YazNzM3lEUEZpUzFWa3VXOVNNX3BOci1VUmZOcGh3bGNZVU1YNy1GQnFBS3FlZE0yVTAxdnQwMkoxNzVzclZ5TzA2VnlwbzVkczR3QTJoSTBtb1BrQkFueEp6ZGJSNWxSU0lLV0h4WnRuYjHSAd4BQVVfeXFMT0J0cC1ieHoxa0tTVUdpN3MtYWlfWHA4Z0hVbHduSjlDeXFRZ1h3RTc2cVVIQUZaTENWMl9vcWl6RnI4Q3NGeERGeFR0WW5fTEh0VVVyZUEzbjk1LUNpd2NIT1RxczgzOVZJaldRRU9ONS1GR0JjM0VjVUZmS0tJcEhxeGJ2YUNKd21MM2hoTXQ4V0hvNnFtbG5SbHNPRGNJaHhPb0tRWnZ6STE2ajRoamkxTHpoaG1JMFdZM3JmaXpFMHlHSzk0VGZGVWNlOEx4MTYwRk9TWFhMT2ZCQnVR?oc=5",
+   "fecha": "2026-12-06T23:28:33+00:00",
+   "resumen": "Volvo y Mack fortalecen su producción en Norteamérica con nueva planta en Nuevo León",
+   "bono": 3,
    "enriquecido": true,
    "prioridad": 52
   },
@@ -2669,21 +2706,21 @@
    "prioridad": 49
   },
   {
-   "id": "op-034163c932de",
-   "empresa": "",
-   "titulo": "En Zacatecas, presidenta anuncia ampliación del nuevo campus de la Universidad Nacional Rosario Castellanos para 10 mil jóvenes",
-   "estado": "Zacatecas",
-   "ciudad": "",
-   "tipo": "Escuela",
+   "id": "op-eb8693ea52da",
+   "empresa": "Oxxo",
+   "titulo": "Oxxo inaugura su tienda número 25 mil en Apodaca, Nuevo León",
+   "estado": "Nuevo León",
+   "ciudad": "Apodaca",
+   "tipo": "Retail y otros",
    "origen": "Ya en el norte y se expande",
    "senal": "Nearshoring / inversión",
-   "fuente": "Gob MX",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbE9SWWo0SnJrVU01bFpXT3diamZzd0VUMnd0SEhybTRXajBKTDZwcE9MQUphOW5WMUltTHljclU5SkM3SUdYa3ZpWGVIMldVRU92OHZ5VGl2UGNpcTlUV1hKa2hpS0EzajJvanZGcjFaaXFxZGRidTlEU21tTHVjMC1qcWZyQi00eGl4bnN0dGRLcl9qVDNKQmZURlZTMG1IOGtHYW4tVWp1c28wRTFuWHZ4cFY3cTBoSGV5OUg1QVViUXFVRWtGRjBXS3ZicFdSOG0ydXMwclM0U2dIbm9jYWNmZDdCUVg5U0tuSWl5R3YtTllmNTNQM0RiOA?oc=5",
-   "fecha": "2026-11-30T23:59:00+00:00",
-   "resumen": "En Zacatecas, presidenta anuncia ampliación del nuevo campus de la Universidad Nacional Rosario Castellanos para 10 mil jóvenes",
-   "bono": 0,
-   "enriquecido": true,
-   "prioridad": 49
+   "fuente": "Consulta Monterrey",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LRUhwaWg1aFZCeC1ta2cwQmZRTXJ0a045UFVuTmh4VTFfT09YczY0UVFDdTFtVUtRQkxMb3NENVQ0U2pfS0g5VmdsQUlEaW5ud1NCSUpRNHFCUUMyRzNDeE1weFBETUdBZ3NPbUxfRGxyU0piRlNqUg?oc=5",
+   "fecha": "2026-12-09T19:55:57+00:00",
+   "resumen": "Oxxo inaugura su tienda número 25 mil en Apodaca, Nuevo León",
+   "bono": 3,
+   "enriquecido": false,
+   "prioridad": 48
   }
  ]
 }
