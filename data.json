@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T10:32:43-06:00",
+ "actualizado": "2026-12-20T10:51:43-06:00",
  "fuentes": {
   "consultas": 67,
   "ok": 67,
@@ -7,6 +7,78 @@
   "detalle_fallos": []
  },
  "noticias": [
+  {
+   "id": "nt-201ac60ff6aa",
+   "titulo": "inversión extranjera en México",
+   "medio": "El Economista",
+   "categoria": "Empresas y grandes negocios",
+   "tema": "Nearshoring e inversión",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSmZpc1BEd3hXYjB0ZlJxLUVfczNTbXFyNjZlUU9Pd2lrVzhLSUN0TnZoUzVWUHhLM0t1RkRlMnl6WFV5WjA3TjZJclJOdXFfRzZHdVZTanJkVnVYZ3ZZc0dKVm1kX3RXOXNoa0RMVDZhYXAxakppZHk1b1lBbFQwRTVEZ2EydUJzMUJKOXFXOWwtbEE?oc=5",
+   "fecha": "2026-12-20T10:32:49+00:00",
+   "resumen": "",
+   "impacto": "Señal de empresas que llegan o crecen en el norte: futuras oficinas y sedes que necesitarán diseño corporativo.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-0915e9f3958b",
+   "titulo": "Primeros departamentos de Vivienda Pública en Renta estarán listos al principio de 2027",
+   "medio": "Expansión",
+   "categoria": "Empresas y grandes negocios",
+   "tema": "Mercado inmobiliario",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdUNiV0JpZ29XY0hyb2d3Qlh6eDh0YXhWVGtDXzNETWJQRTg4TWRuSE1SZnVDLU1HNG92d05lbUFkbHhSSVJ1XzRvYUp3cGlldmV4ckdfSkRic3g1X1JQUE9TSTlOMTZVQlB5a1VQaEttOXJEbFRTdTk4NEoteTg4aEtRNHdBUlVwejkyWEdpM2jSAZ4BQVVfeXFMTzRKNi05LVcxOElRUWRTZ0ptM25zOEFOSUIxSE15UjFfcUE4OFktZzE4TEY3bXRnUU1oMTA3Q0p2UmU5RXZ4UFdqQWZfTVpCOGt1UTJIZkxiRVhfOFlTMF9vSm1MYl9LT09PMHlRT1QwbXJDRWhCeTZHZlZvcWhjZUNwSkNSUF94ZGhCZU1pUHBRU3Voa1c5a19GSV9ubWc?oc=5",
+   "fecha": "2026-12-20T02:19:00+00:00",
+   "resumen": "",
+   "impacto": "Refleja la oferta y demanda de oficinas: menos espacio disponible suele empujar proyectos a la medida.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-c0b4b759cadb",
+   "titulo": "Año Nuevo con más aranceles: Trump amenaza con impuesto del 50% a autos canadienses",
+   "medio": "El Financiero",
+   "categoria": "Economía mexicana e internacional",
+   "tema": "Comercio exterior y aranceles",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSW9KTFp3S3ZrbEVNbkpMSlhjVHg0RWEwbFVXQTBTVFdYbWFlSHEteHhCSlY1QXFGaEdjWmxmZTZISWt5aGJVLXZqOGRJcVNqOFF2Y1gxTk11OUctaXNOODlsa0NrTlo4aXBiVFZVTy11OWxNeHgwWTdWX2xfX04ydHBXOTlJa01QUE1uNEFab0s1UXJHWXRwNlZDcnZUQzVXeWdMRk1xUHRlVDNDN3RSeW5INmEwUVVxb0V4dVhKdmZHd2l0Tl9iTjltaDFvVnc?oc=5",
+   "fecha": "2026-12-20T00:10:00+00:00",
+   "resumen": "",
+   "impacto": "Cambia el costo de materiales importados y el ritmo de inversión industrial, con efecto en oficinas de plantas nuevas.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-92a730239911",
+   "titulo": "Relaciones personales, estrés laboral y otras tendencias en salud mental marcarán 2027",
+   "medio": "Forbes México",
+   "categoria": "Gobierno e impacto económico",
+   "tema": "Empleo y salarios",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTFo4VkNDVzBZT3hhOEJtcjNjSDFaVlNTUzlCMlp6Unl5a2lqRkJtUkNMUllXOHFZbEFxaWRWNTRLc2RxUHdzTGFIR01UN0pKdXJlTC16Z2xwNGdvQU1zcmJRSDg1bThFRFN3dGZnX3NsYk5BQ25vak1mX3Q1RC01N3dlaUJ2YTBDX21hNXpZYUtLeG1VSkpoVjVpbml6WHRfQzdpNGhLbjBUa2Ix?oc=5",
+   "fecha": "2026-12-19T19:44:00+00:00",
+   "resumen": "",
+   "impacto": "Más contratación implica más espacio de trabajo; cambios laborales pueden ajustar presupuestos de proyecto.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-00f2f4e4d558",
+   "titulo": "Ley de Rentas en CDMX pone en riesgo la inversión y la oferta de vivienda, advierte Barclays",
+   "medio": "Expansión",
+   "categoria": "Empresas y grandes negocios",
+   "tema": "Nearshoring e inversión",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSmN3VXJhWXkwMUNydkQyeVZyQTdiT3BrTjBTWFB3QkNnRk9mbmVvSkp5VlAweHZpWlZKYkdNYjRqNE42MXgwN2NqdkY1bjdGMUJLNUpycktiNWVjR3hCbkh4bmhDSjNIMXVVSjR5aGNkNFExQlFPUUVvUV9adXVoVUxtNVRmS3g1RGgxeGpZbUlWQzBEbTFmbDl1Q2pSR3p0Ums3Q2ZNTDhQRW5yeUt1WlVnYkhPVXNpMjRfX1hHRy1WcDdGSEhhcUN0TXVqbmU2YTRKRG5tb9IB5AFBVV95cUxOYV9Kc0xrV09mX1M0c3ZlaWJvSjN5ak54MUxkd01kaTE3TXkyWXNzcGh2ejJpZEJ2SUE0MGFkX3E3d2tGWnRTNlpkSjgzSVZCTzZESjB3VGQ5akZzcmxZa251dGt2U3pkZDF4Z3FkcEJVclNFclB1azA4WElHbWY2ZUxwb2FOcnlmU3AtdlczYzQ2MmtjbHI2ZFlTUGRTYlA1NWFkTWR6Y0FJYTluZTZJcndDUUxpUXJ6cWg0U3JFeTFZT0tiNXhoUGRGMnBMWmRWZ0M2N05SMF94dmVVN09pcDBkZkM?oc=5",
+   "fecha": "2026-12-19T17:07:00+00:00",
+   "resumen": "",
+   "impacto": "Señal de empresas que llegan o crecen en el norte: futuras oficinas y sedes que necesitarán diseño corporativo.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-add4d2a39166",
+   "titulo": "GAFI sugiere reforma al SAT para supervisar criptomonedas y activos digitales",
+   "medio": "El CEO",
+   "categoria": "Gobierno e impacto económico",
+   "tema": "Leyes y regulación",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYThUQU5iRjZ2eEhkMkU3NXd0OXlQcmkzZkVqUkF1bWRCVzR1NGZmdWdSeDN1RTRiNFhaNk90MFpWc3VSWEFkVDVXS0hTLVk0YVVqWHJuLUY3Y3JXQXR2T0I2YTdXMjJuMkxwbUx5TEF4YXVBd0tXQXRIdV9LUVdDeEE5Q1RjV2Y4bWU5N1V4ZS0xVkxaWmw5bFhLLXBMWkFmQmc?oc=5",
+   "fecha": "2026-12-19T17:06:44+00:00",
+   "resumen": "",
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
+   "enriquecido": true
+  },
   {
    "id": "nt-5d228791820b",
    "titulo": "¡Basta de ‘Stalkear’! Congreso CDMX tipifica el delito de acecho",
@@ -56,6 +128,18 @@
    "enriquecido": true
   },
   {
+   "id": "nt-0cb4d7df21db",
+   "titulo": "Pon tu aguinaldo a trabajar: 5 inversiones con interés compuesto para incrementar tu dinero",
+   "medio": "El Financiero",
+   "categoria": "Empresas y grandes negocios",
+   "tema": "Nearshoring e inversión",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM244S3ZvM01Yc2laRXNqeGdFdzM1ZEtTVEdrX2dKUFdXS3pmUGhWOEpVV0Rta0xMcjc2TGxjSlkxblhsMDlESk1ycVVOajJkME5JNGxJUEw3QklncDByZUNqYzFhVEYtQkJoQ0xzVjlXNXpEcHpiMmFKT2IzTGxfa3VuaFQwSEFFd2k4amVwQmhQOWRpMnFxbVNYT0ZiRzdYaGJwNXlZd1ZnbExtaHpfU2hKX3l1N0ZaWlJNb0FrakxITnRtTHNXUXE5OUhFZFNZOC1YUm1qY0ItVTdvcF9mNQ?oc=5",
+   "fecha": "2026-12-19T13:00:00+00:00",
+   "resumen": "",
+   "impacto": "Señal de empresas que llegan o crecen en el norte: futuras oficinas y sedes que necesitarán diseño corporativo.",
+   "enriquecido": true
+  },
+  {
    "id": "nt-e008fee526ea",
    "titulo": "Las claves económicas de la semana (14 al 18 de diciembre): De tasas del Banxico y consumo",
    "medio": "El Economista",
@@ -80,6 +164,18 @@
    "enriquecido": true
   },
   {
+   "id": "nt-a76c1ef283c9",
+   "titulo": "Retrasos en incentivos fiscales provocan pérdidas en inversiones para centros de datos en Brasil",
+   "medio": "El Economista",
+   "categoria": "Empresas y grandes negocios",
+   "tema": "Nearshoring e inversión",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMDhtTE4zelE0WFNiaUx2TUFSZzV4NUtZeGdBR2VyOUR4Vi13MmRIR0NRVG52TkwyaVMtci1LTFc2THB0bEw0a01RZ0N1OTk0V25pbEU5bUgtcGEzS2JydnlDSGNKLVJ1OUR0WHp4NWUyYk15WGNFaU1Eb2UyTVRMMV9VZFZDZlpXUjB2dWRXWk5JaXJOam92Y29ZbTVkMHI5U1B0WEJXRktlNUNyNUhEcTRTRFhEcnF5OGxUdHFlOERfcEdHRFZlNVgtQW1VcHlxVm5nTVdvaEzSAd4BQVVfeXFMTm5vSVVILURwYTFKSEgtdUpLb1g4b29rQmpWbzdtODR4OXFRcE9Vb0ljRlBQODBpa21iTENPazlIZTVPbDQwb2VTX21EeHlXeEVDUVFKbUtVc1p2SU9IM1FwSFVKelAzaXFpeENXeGdIRjRmYm5KX3RMYldrcGl2Q3RxRTQ4ZUdJUUVvLTIxSUJ3QWRENjVLVlVjdUlqNUc4bXp3NUh5RTFjRHJSVGthMUx4ckdOeEtMTjY0dVdzOHhNVUZMbG5FNlE1YzJFVUszMFlqX2NXR2VEZ1F4NklR?oc=5",
+   "fecha": "2026-12-19T02:05:18+00:00",
+   "resumen": "",
+   "impacto": "Señal de empresas que llegan o crecen en el norte: futuras oficinas y sedes que necesitarán diseño corporativo.",
+   "enriquecido": true
+  },
+  {
    "id": "nt-85a5952db97b",
    "titulo": "Publican en el DOF las reformas a la Ley Federal del Derecho de Autor",
    "medio": "El Economista",
@@ -99,6 +195,18 @@
    "tema": "Tipo de cambio",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcTBMVzkwc3dpWUVUelo0Ukk2UjJYbkhOZndRX2pKVFpBTGFNb0YyeGxCZXZ3T0tkQkFKbUpuNmVxLXhXNFhFdC1GVm9Tem44aE83TXZNYW5KRjdweWx2QkUxYUtMSF9RQUtVVW4xQWpDa21aR0NwSWdWRVVhY1VEU3RYUXZJb2Y0X05NaGFTcVp2WFJ1SXdz0gGcAUFVX3lxTE5FVTRRTlBzSzYzX3FGVWt5cFhJWl9TTk5fTEEyZlI5emxjNnllbHNCcG5wNFBtelpqV2VUTENyR2ZsTEQ3aVZpd256RDBqSUNMQkxLOVBDQ1FyR1VUTmhYT1hsdmJ3cGUwV3NjOUY5dllZVHRQcUpBNlhWWVFSa2YyNkEtbmI1VTJMUE5MejktZkhPdDI4UFQweFZyVQ?oc=5",
    "fecha": "2026-12-19T01:36:26+00:00",
+   "resumen": "",
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
+   "enriquecido": true
+  },
+  {
+   "id": "nt-cb9bb431e578",
+   "titulo": "Anthropic supera por primera vez los 2 billones de dólares en Wall Street",
+   "medio": "El Economista",
+   "categoria": "Economía y política económica",
+   "tema": "Tipo de cambio",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHNOUnZtb21KcFhTclRpLU5EbWRNNGR3NUl3R1A1TEw2V0NiclZrMHVRd0dYUVlkVXFRRFBmSjdERHNwV25WRVdVZDRvNVg3UDZWVXlOcHlqT2MteUUwaWRELTl1LXdCbnVUVEdHZjdKWTFoQ2l5b0RXcUd6c01fYm5McU44LWVvZ2pzZDVtLUNSTzdyRDk3T0lzMWxDZ1lTZlVsOXVTMkJiTUdTVHhPRURhaHc1Y2tfMi1zMHpB0gHDAUFVX3lxTE5HM0NyUlM1OHY2cTZmLVE2UElWMUhGcW9hZHpWZmMxa3JERGNsaXhHVXAzUDB1WkphZ0diTWdOZHUtcFhMZ1pNLTRoMXVRcEFrZ1hQTzZUVmIxQmphSG04Y29vUm9Pa0oxX0RyaDJ2Y051MGRkYV93SDh5TFRVOFpYWXpvV0J1eU80VW1IOGtGNnJrazl1eW5VUERLNUVDbF9uZ0N5cnBXSnJjOUx2Qk94MDlfNmFUandaeHFqbFg1bkZocw?oc=5",
+   "fecha": "2026-12-19T01:14:47+00:00",
    "resumen": "",
    "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
    "enriquecido": true
@@ -388,8 +496,7 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNalpRRDU4ME5VR2d0cC1NcjZWR3E5ZFduTjNNd3A2MWliRkt3eEtFb2tZZk9nM1lwQUVpMFNKOEJNY0c0V1o0N0lCY1VzSXVnUm1sanVBMDRnaElDV1hSeXZIeHZNYzdUbDJDbE55UTNvU0N2Rk1wM1pla3k4a1I4RGRwVE9kQ3NZZ0EwWUlhOUVENGxZbDY2NEg3ejZZZ3BNVDFVQThMX1VhdXBwYUxnMTUzVGVkYjZJazhybXVPNNIBxAFBVV95cUxObE9PS19lb0pWc1VTOG5JMXkzYWVsbFFkNHdreXZ0QWNtNEpwemh2SDZMYXhHU2ZoWGFuVGdnZ3luVU1uaG1VVzFiYllyZVZTVVp2Y0Q0M3J2LS1laWZyNEw2VFRkckZ0c0NSR0hTZUVwWUxOcDMxa0U4NmdlOW44V3lZM09mQ0NOQ3d2WWlfanVla1I0c2FVZHphcV92bUNaOVhvaWlRdGszQ3RSdVU2ZTYycjRXM01lZDQwd1VHTlVTWjRI?oc=5",
    "fecha": "2026-12-18T16:49:29+00:00",
    "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
-   "enriquecido": true
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
   },
   {
    "id": "nt-cd90630af05c",
@@ -400,8 +507,7 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWW94cUNtcy1QeWpFc1V5d3FqLTRZT0xDbC1lcGNBR1gtY2k4QktlLTBGRjIxUEtzVDFiS195NURMaTlHUVBzX0p1R1JKS3g0c2psYTFXQkNhejBHT3lJMVBveEhhNjNxekVWalMxX09JOFJDWmd6NjBuODZ4WlVGWERLNHlkb21SczdkVnVmTHdYMjlTZ0VrdnV5OUF4MVR6c3hJLXhVSUZhUHo4ZkQ5dkdiVHFYR25yeHl2TExEMlNpMlZORFV3REZLLTRYd2dBQUE?oc=5",
    "fecha": "2026-12-18T16:03:43+00:00",
    "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
   },
   {
    "id": "nt-f2df66b1fb47",
@@ -412,8 +518,7 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX3lpcjVyUXVncDZSMFVRV3hsUnZuMG4wRE5tdWdaZHBVY2JhWU5lcmFVT2V1QjdLYUtfSHlPSFNtYTRWRTlBSExtSkUtN0VKSlFrRDNRa19aX0ZOUWdNNTRVNHBrbTVndnVyMEZiSWhyZTBTSUZPdHZwQXJoeW9SeVlUajNsUFRocnhrdlYxUElfTkdNc0ZtNWlzTmRhSmtJQVhIMEx1N3M5a2Y4WGRnNE9jdnBVMzhJTDJDNU9SNnRCNmduRjR6SWZ0bThMbDNZRDN6SVFB0gHbAUFVX3lxTE9oOEY1cjdQajJ5TE9zd1IzYUZITUlDdmdIcDlkYVZMU0xuT0c5aDNadERLRkF2d3pwX0ZiV0NnYUx2a3QzTzI0VEtrcXRXX0ZiZnVsM0ttb0Zpb1M2dGhxQkJGR0hWV3ZtNER3RFdxQnlOX0VHbnpudjFKeHpTcl91cGxkNy1GTWhOVHdYb3BXaEswelpadHJZMnZlTnZTeXJQNk1HSTlRMjg4QWRQc3JHMGVXNzdVeGVaWEJneWhrS1lnX1RUeUFsWjlqaUpIcThrU0Y5dFMySEZxbw?oc=5",
    "fecha": "2026-12-18T15:19:49+00:00",
    "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
   },
   {
    "id": "nt-1f4632783e86",
@@ -424,8 +529,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdlZYVXRGam5oU3M4TjU3LWZMMU5PTy13Mm1mWXB5MFhfbzRWeWItTThpdzY5Z0c4ZmtHOVRfZTVjQmxZc1I2UVphaENPU01reUlBOHJ4SzRRVmZJaF80VTdkS0FJeXJHZzl1VFBnVzV0OVBIMHVxSkxDWEpJU0RuRktFM1ZjTm53bS03Q245N2NwMDFZeEJUQmtoVFpJR3FnbnNFMWVkRjVKMnlUemVLZ294dGpYQllqcTAySHY1eWo?oc=5",
    "fecha": "2026-12-18T15:15:00+00:00",
    "resumen": "",
-   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos."
   },
   {
    "id": "nt-67075e0244ef",
@@ -436,8 +540,7 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3U5MDlnQS04cmJYTjltYjBxZmhVem5nWkc5cnZleERkdVYzR2pqUnM1cmFpX2hMOXVDNTZvY2s1UHZFNUZFZlR4N0dQaExMdlFZelJlb09YTlFCd0R5Z1BvdHAwVUIxMUs3ZURvLURVMHZxUVFFVi1yUXlseGRYUEZjOU0xVFl3MWtCUXVwd29IdEZsSHBHLWdkUi13R0nSAawBQVVfeXFMUG5oVTFzaGRQUVk1NkdZVlEtZFdtekZmaXVOTlFXSVZObHAxWDB1QnVaLW83alJjR1pxTXBUZE9Ecjd0aWpQTWQ5bVNWbGprLUtnSlN2aVlGZFlmbEhpby1pSGtndnMtRWgyVl9EMUVodVpKR1dxNk85d0NwcGdpamlhdnl4dTlVTHl3dnJRY1FvVHAzVFVjRExjTnR5MmZQQVR0WUpJbnNfeDY3cQ?oc=5",
    "fecha": "2026-12-18T15:11:00+00:00",
    "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
-   "enriquecido": true
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
   },
   {
    "id": "nt-db3b38c835ee",
@@ -448,8 +551,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSnRoY1h6dHo0WTJrVlFTZFVlb0lkRTRxdV9MbC1xVzVsQXRLS1NXbl9CbEpERG1FOUQyRXFWZDlXbzE4ZXA5QTZtOUw1eDZ6SXV4Yk5SUkJyM2gySWtQLTZXa1diRXp4SWJmcUNyWlNIMHZ0TGdmUXRpaE93eDZjOEUxcnN3ckk4RllXVjlKSG1PekNBUFJlUUUzMGxpYnNfVFNzaVlVd2lhMF8zdHhMOU9jYmRYVzItNmdmdzNUcnFQd9IBxwFBVV95cUxOS2o4bE9DQm8zcmd5TlFrakhSQUJBMFJFeUxQYnBLYWVob0dncVhMbFhTbFRsUVBOODIwUy12bnd4eGRGTEh4N2xGZ2p2bmkxUVBvT2oyeEoyMmtOZkc5aDhKM2F4c0N1VGJmNTFkVExfYXVIazhOcXZyZ1lzQk9PanlNMXltbXFJbk5HaWxqeGhXY2lxS1o2TWx6ZDFVSTljTkpRb0lxdlBmaWpwdGoxWGVKLTU3MTVFeWtSdFNIbUdXdnNYeFdr?oc=5",
    "fecha": "2026-12-18T15:00:00+00:00",
    "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
   },
   {
    "id": "nt-2f4f4b72bd8b",
@@ -460,8 +562,7 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMWJBWlVWVnVUUi0zdGh0NTZ5UDZCcGdXRlIxU0pVa09IUU1raHAwVzl6RUkwYUdkaHBTSXBPMkI4ZkpvSDc4ZUNhbDc5R0l5c296Z1F2cGhmZEJPempieGVjVlNhWWhYVHVmUGQ1Z1J0end3cDBObnMtSk54MXQzTzVXSkdQbjRFc0RuaWZDcFF2NUw1OW9VSzJYeGtjMWhMRDhIcEI1ODdfUXFfY0tRcm16ZGFqU3JNblRPdzV2Z2dlTTlLT2RpVzE0ZF8xd2JNYlhSNVBR0gHbAUFVX3lxTFBOZGpJQzc2dG1BbE52TGgwc1lrX183NndhZ01JenhTQnhabFZNcmFUZDlkbm5YZUpabk5KNktEb2FTVXRvTUw1a3RvODUyU0VzNW5PTUF1UjNKOWFTMkdyOHR1SS00eXlIR05pVzNtS0l1TTREZ0RvNUx2d2tma0MwQ2dsSzdIUUxjd19xaHJDMmhUdzdLaDB1MF9pWFRnaDNiVTd3N3NsaExjVlVCUzg1UnZTUVRPYnpfdzJvWkliOV9FVjA1QUZtTlMyeDlpdVN1ODdGTzlvc3NiOA?oc=5",
    "fecha": "2026-12-18T15:00:00+00:00",
    "resumen": "",
-   "impacto": "Refleja la oferta y demanda de oficinas: menos espacio disponible suele empujar proyectos a la medida.",
-   "enriquecido": true
+   "impacto": "Refleja la oferta y demanda de oficinas: menos espacio disponible suele empujar proyectos a la medida."
   },
   {
    "id": "nt-3abb8cc523f0",
@@ -472,8 +573,7 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU3h3aTEyZzhZS19jZlJFMTRXblg1RXRRMGdyOTRmNlBQZ3NiWkRyYlNfbTZydy1iUm1UTHUtZ2x1MmNva0pmRFpnellWUEJ4TTF0ckVKX1BhcmF1ZWxLR3BtdGEzaC1yMFlVS25vcDlNWkxwTUUtb0FjckJORjBzZG9adGNlVWtmYzczRW02VUxTVF9jU3M2Z2dpek1BYjRwSmQtTlZ0VnBlYmR0VFo2SzVjdC1FNXpvdlJDQVBR?oc=5",
    "fecha": "2026-12-18T14:25:00+00:00",
    "resumen": "",
-   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos.",
-   "enriquecido": true
+   "impacto": "Un mercado optimista favorece anuncios de inversión y nuevos proyectos corporativos."
   },
   {
    "id": "nt-07d5876cb3c3",
@@ -484,20 +584,18 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb3U5M3JlWU9uamRDb0N5UkJmTVEyclZZZEd0R1dWaVZMM29vSlIxdDNIb2VjblpQMUdYVnJmenpybDFLQ00tQmtsTjN5OF9oNWZoTjZ1Um5uQlVSYkZQMHVzM2YyX0YxdkwyTjZEWWJBM2dzV1Rod0NWRVpuRkVjOTRmblExWEVjWXdueldPRjJrSmlaem5ZbXRFQlhTblFuRy1Vd2xuOE5leUxkajJJQnQ1enpFdkgzMFE?oc=5",
    "fecha": "2026-12-18T14:18:00+00:00",
    "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo.",
-   "enriquecido": true
+   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
   },
   {
-   "id": "nt-4cc6931eb06f",
+   "id": "nt-fd4db60fa203",
    "titulo": "Principales bancos centrales del mundo entran en 2027 con distintos ritmos de alza de tasas de interés",
    "medio": "El Economista",
    "categoria": "Economía y política económica",
    "tema": "Tasas e inflación",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVmFhVlZQVnhqR2c1Q2JMRFc1V3N4aWpmQW15ZnVWZlQxZVVMc2hLUGs3V2V4THJQRGhUZVd6QzFFVF84UlNqYktvTUdod1FjdXBNR3lFaXVFalVibVFwVnRFSnBHYXlZVi1KekJJODNfSGs3TXA4MlFPYzdnbFppUi1UT2RHQjNPNVlhRk5UVjBnaGdEajVQdG16UV9Sc1Ftb1ZmbXh2Wkk1Y1VEcXRTUGE2WFFsU3NScnlvUGpNNi1Sc28yd01MaG41a0tXalRobl96d25vTnp1RGZP?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVmFhVlZQVnhqR2c1Q2JMRFc1V3N4aWpmQW15ZnVWZlQxZVVMc2hLUGs3V2V4THJQRGhUZVd6QzFFVF84UlNqYktvTUdod1FjdXBNR3lFaXVFalVibVFwVnRFSnBHYXlZVi1KekJJODNfSGs3TXA4MlFPYzdnbFppUi1UT2RHQjNPNVlhRk5UVjBnaGdEajVQdG16UV9Sc1Ftb1ZmbXh2Wkk1Y1VEcXRTUGE2WFFsU3NScnlvUGpNNi1Sc28yd01MaG41a0tXalRobl96d25vTnp1RGZP0gHiAUFVX3lxTFBvVmRhQVNBMTZ3NVBlcy1jZXFoZWdzOW5wbUpzeTBfNHJxVXVMU3dTb3R2cmo1c2paRndhRTJTdjZWbEp1SzBsNTRnNlU1d1RlVldwRTJfMGVzcVdxV3U2ekh5TnY2TzdlVTZTOVJ1X1JESUwwUF84OWRjWmE1aXVKNFpoT3FVNjJlVFltZTZzNmZnNDl6aEtqajR1UEFwdzhKcWd4ZGlrb0RSRXlWemotdkZHVFI5clo0MDFKM1ZYQmtEcTIzVGk0VE5uWk5rWU45cGwtbkdvUkVaZF9SSmFoY1E?oc=5",
    "fecha": "2026-12-18T14:00:00+00:00",
    "resumen": "",
-   "impacto": "Las tasas y la inflación afectan el costo del crédito y la decisión de las empresas de arrancar o posponer obras y remodelaciones.",
-   "enriquecido": true
+   "impacto": "Las tasas y la inflación afectan el costo del crédito y la decisión de las empresas de arrancar o posponer obras y remodelaciones."
   },
   {
    "id": "nt-8101c6ec7b8d",
@@ -1599,105 +1697,6 @@
    "fecha": "2026-12-17T03:56:00+00:00",
    "resumen": "",
    "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-55a26661e346",
-   "titulo": "Brugada y la IP alistan propuesta de Ley de Fomento a la Inversión en Vivienda en la CDMX",
-   "medio": "El Economista",
-   "categoria": "Empresas y grandes negocios",
-   "tema": "Nearshoring e inversión",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT2hVLUk5dHZWSWppWHJENmtZZWZPRU9CcGZTSmJhdWJuY1pNWGlpNjZkLTAwTWVmQ1RUaUpPVDV0S3hPNmN2WTBhOHB6ZmpqaWVLbUNJem5oRVZMdkhZYUVBdXV1eldvMUc2UWppOHltb1VQNmVfUmZSUDBxd1NIbFpuRktlSmRiaEJZd09WaU1VVzl6RzcxZTBoOVA0aUtiLUFnMXE2OVYxaDhjN1MwQlVYcW8yelZrTTJkZGdnNmVZYzTSAcgBQVVfeXFMUGQwc1hVRGVOWmlKamE4RjZPT1Y4YmFxY0JOMWJBSk9OYWR4VnZNbjZnY0FSbXMxdld1QWdhZ2dQbzI1TlpZSTBzYU5VUFMwejk2M29zS3VjR05DUVp4eFU4Y1ZnVjRkMkhTQkwtOERXbm5GZkpHNHhpd3hDaGZZMHdXb1ExTVJZV2xmSzZ3S2FscFR6dUI5RjlzZVNLcEV6Z2JEYU5jeHBHQ1BqeDM5b2ZKSHRaQ0RfZGx4MkVlU3F0MXN1TWEtNmU?oc=5",
-   "fecha": "2026-12-17T03:44:07+00:00",
-   "resumen": "",
-   "impacto": "Señal de empresas que llegan o crecen en el norte: futuras oficinas y sedes que necesitarán diseño corporativo."
-  },
-  {
-   "id": "nt-786ce351a948",
-   "titulo": "¿El dólar podría llegar a 21 pesos en 2027?: Analistas elevan pronóstico del dólar para cierre de 2026",
-   "medio": "El Financiero",
-   "categoria": "Economía y política económica",
-   "tema": "Tipo de cambio",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRGxfak15ZTJDVWdDM182c1VnMGJuSUctNkUxRk90UWRjeTNBbXNDcnV3dy13aXVXWENMaVAyUmpDWFlBeXBYS3lzN2dkQVpaYVRINTdVY2NFRFdmN3hUd09aUXpjajdNVjJLeUZaaTN6YzNIRVpDNkxsNU9CTDdSMnRQWU55RDFIVzRIN1ZpOGNNVmtyU3h3bDRsNHBGZUs1RnhtSmpsem90MVBIY0tLQXMtOW1fMndTU2pCb1prTG5XOVRKR2NsYzJYMzhLc05Rdm1KdExDLWFLdHBBUnlfNHZKM3BoRjQ?oc=5",
-   "fecha": "2026-12-17T01:59:00+00:00",
-   "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
-  },
-  {
-   "id": "nt-c3c6a2048c79",
-   "titulo": "CFE formaliza financiamiento por 500 mdd para proyectos eléctricos • Negocios",
-   "medio": "Forbes México",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Energía y servicios",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWZzQzZhTzV5YW45ZGpaT1hENVQ2bFk4ZldTbW1YRlk3QWpzdkFldzJmM2FXM1d0eFVOb1FUSmtQZEVUT0R4eUtKb1JjVTl1VTBuNmF3LUVPOWRPMWtkNWVhS3drMEZIaUtWam1KVGRIUkUzMXF2TFZOSzNZM0VKWkxXeHRMYXNQcnRtSHBSZFpDUnc?oc=5",
-   "fecha": "2026-12-17T01:54:00+00:00",
-   "resumen": "",
-   "impacto": "Influye en dónde deciden instalarse las plantas y sus oficinas administrativas."
-  },
-  {
-   "id": "nt-b0ce68667148",
-   "titulo": "Congreso de CDMX aprueba reforma constitucional en materia de rentas",
-   "medio": "El Economista",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Leyes y regulación",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVZacFY1VmxKTk40eW9PWERQOHpBWF9weTlKeFBxN0pfamxUdUpBM1NqUGtFTVVwZ2hfbHlFUnJ5RzBYNGwtYTM5VUczVGdSNURBR1F6aEE0U2VOZmNFajN4SjBuRWhqbUJFSlEzaVpBMU1OTTJrYW5uWk93RHRfQWZFRnJERlBRZkxEakJmVy1UaVdxbWdXOEJXWTVHWjQ3ZjR0M1NzbEV3c3FEcTJLTnBvWTJER09BNXFF0gHAAUFVX3lxTFBFSjNyOTFkaTBFZnhfTVNRcE5ORGpJZ3lDRGhiUW9VSDJ5aUwwalNDNUptdW5ZTzJVV2ljb2p1WDJ5Q29HSDFPT2M1VHktSkFoNkwtYVY5XzNBR2o1Mmc5RHpIaFlBQnFyU0dnOU9qeHNkd0tQaExZcV9WMEFlN0F0THJ3MnVIMDFFdm9qNTNFZUVTYkNkNFhWSG9FWnhMd3dIeWRWQV9ScnlPTUlGTWhoUnBLbXJ4T25qNzJFbFJBYQ?oc=5",
-   "fecha": "2026-12-17T01:38:55+00:00",
-   "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-f4bbcab0483e",
-   "titulo": "La cantidad de alcohol y computadoras permitida para entrar a México sin pagar impuestos en Aduana",
-   "medio": "Expansión",
-   "categoria": "Economía mexicana e internacional",
-   "tema": "Comercio exterior y aranceles",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ19iTGFuYmxCVzdoaHZBbGU2WEJSemJXZFB4MjFvb2ZlZnI0NmQyT2JtRnVVRzc1N2FZcGJ6T2l5QlVUUGo4aGs1OGFfc0JyREh3NEpxWWtURmRrNlhWZTZCNExHRDhVZzhhaUtuaTk2OVN3c29jS3hYVmJiZzRieXp0NnhGdDVNYnJlbjlzTEtwNEVUU29DcDQ1SmNfd0VUZ2RoM1FR0gGzAUFVX3lxTE9VTEVZemZxbXNLUzlEQjVvM3ZOZ0tRUWNhSk9Memg2bmFSN2N3WnYzaFM3YzZuME5XRk9QcUxGU2VvejJHNEYzdGRvZ0hSMUEwRVBTQUlnbGF1VjVaSnh6d3lxOUd6RXdyVTd2dmdMYkNiamZYQ1F1OU5HX0N2dTBPQjlmaVpZUmtWZl9mbVRzMTU5ZUYzYzF1LUk4MkM0bFdUZGxId0xZaUtXWWZidnR6Qks4?oc=5",
-   "fecha": "2026-12-17T01:34:00+00:00",
-   "resumen": "",
-   "impacto": "Cambia el costo de materiales importados y el ritmo de inversión industrial, con efecto en oficinas de plantas nuevas."
-  },
-  {
-   "id": "nt-3e1ae6b5145c",
-   "titulo": "Peso mexicano cierra en 20 unidades por dólar antes del anuncio del Banco de México",
-   "medio": "El Economista",
-   "categoria": "Economía y política económica",
-   "tema": "Tipo de cambio",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMEtwSTN4R0NaLXBvUUg5YUtBMlpKMTBGb09pLUcxbjE0MUlzbFBMOUYxVkstVEtQU19QRERkZUpBUHNSVVRYZHMtV1Joa3JfbUpSQnE5VFRnWkVmOW1IQjFsS0xlQTJVX1BWSWZtbjRTRTE2b3NyTW9kSFk2aG9uaVg1ZWM0WGEtWllVZXowZHg5emstdHlZS0dqTFpFQzUzZnRRQ0wtTk1obll5SUNKZTBDWmxHSHU1aDc00gHAAUFVX3lxTE5YWW4wYVN4M3hmNEhGMXEyNV9SN1Nla195c0hJbUtMbENtdHZGcWFuR1dkcE1ZOGhNbTBETG1RRmY3OGp1dFlfdmJWcGdELU8xRE1Rc2VidjhGMmxLNmtoc1J5VlVVb0M4YzN1OEN6WU8xSWVINi1nRTVtbVppNFh1SEIwS0NmLWZJWTlqTkxJSlpNVVROblc2V2NMS0dPRzZXd2kwdHFDVWNxTG1IRGZuVXdWMmVucWFqOHExZk8wWA?oc=5",
-   "fecha": "2026-12-17T01:28:19+00:00",
-   "resumen": "",
-   "impacto": "Un dólar más barato abarata mobiliario y acabados importados; uno más caro encarece los presupuestos de interiorismo."
-  },
-  {
-   "id": "nt-3c4dcc671647",
-   "titulo": "Retiros por desempleo de las Afores superan los 2 millones en un año por primera vez en la historia",
-   "medio": "El Economista",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Empleo y salarios",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa05IYkF2eUJrRVRYZFcxMXduZklCdF9yRlVRQ2R6MnRraFQ1c3FtbEhpc2NEOExuVUZ6VFJ1RjV2WjFNUG5iNmc3TDBfa2FQOGhvbHVzOUtnbXdNZDZOOXJ5R0E1akJiN1djd2NhT3EtempFTkl5OUJwbmpBSmNpTFpQNGlIVUVVanNqenlHWTdvbndZQlRFeEExbnAtTTZvY0lDVE9WOHg4REpBendrOWJxT2xhUm95Njh0cFJyOHFpTVNHTlVrcW1B0gHPAUFVX3lxTE1MdThFcnJ1b2FTYk1pTzlCVUs4aW85d1ZmN0xVRzlYYzdXSEx5VENfUTZRQV9YeTdTc2FVWWEwV3hGcDdTaTBjQUJFelVGWTlHRW5BS2JIaUR1Vm9ieDd2bC0xQWVEaHBlTU5vRnoxWVlQZHZUZHJSTkYwX0FDVjNWdENxb3I2TEpLb1JZZmN5MVVzS29VM0I3ODE2Qzc3cmp0S3JneGFTYWZUN3EzSkVUbkZiTnlONEs4S0xPaUItcDEyaUZXa2hGZWdaWVR5WQ?oc=5",
-   "fecha": "2026-12-17T01:26:54+00:00",
-   "resumen": "",
-   "impacto": "Más contratación implica más espacio de trabajo; cambios laborales pueden ajustar presupuestos de proyecto."
-  },
-  {
-   "id": "nt-d54d42be53b1",
-   "titulo": "Senadora de Morena cobra 133 mil pesos desde EU; suma 18 ausencias en el pleno",
-   "medio": "El Financiero",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Leyes y regulación",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNTdhb3ZBWk5qa3BwaU1DNzhObWo3TnhaNU9mZWYxRmNlMWVWTzRzLWR6Y1EyVVFOVW9SaE9GS1Axa0RtSXlrSXBUd2dwb3JNVi1iN3d3SDNsTUFGYjV2X3loVE80N2JXZW00YVBKazg2T3BPa1dTVXROcVpqMEpEbjBuLUk2dHl4NWZsNmlrRElzQVdBcndaN3NWN19scjJnWWxPTkJuRi10YXpobmRXMTh5YzhCM04tb200ajJMbGU?oc=5",
-   "fecha": "2026-12-17T01:01:00+00:00",
-   "resumen": "",
-   "impacto": "Un cambio de reglas puede acelerar o frenar aperturas de oficinas y proyectos corporativos."
-  },
-  {
-   "id": "nt-17cc3e6ce607",
-   "titulo": "Alza salarial y reducción de jornada elevarán hasta 18% costo laboral por hora • Economía",
-   "medio": "Forbes México",
-   "categoria": "Gobierno e impacto económico",
-   "tema": "Empleo y salarios",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEg3YUpJNHFtakJfWUN3bXhCNGlVMDNyZ2loX1huTC1fVVpCVXhsSHlxMkN4TU9UZVlTQXE3MjN0TzlTbzVPMS1HdWEzSXQtMkI0N0tsamFXaXhUeTRGTWtlSWZNT1dhbkpWQkNpaElSSzVIQmdiQ1FqcThzY2JHMWYtY242R05xSG5mMDRTVERqeHRoN251X1JaS2ZPUTB0aGc?oc=5",
-   "fecha": "2026-12-17T00:20:00+00:00",
-   "resumen": "",
-   "impacto": "Más contratación implica más espacio de trabajo; cambios laborales pueden ajustar presupuestos de proyecto."
   }
  ],
  "items": [
@@ -1716,7 +1715,7 @@
    "resumen": "Inauguran oficinas de Morena en Tijuana; Julieta Ramírez llama a mantener principios del partido",
    "bono": 8,
    "enriquecido": true,
-   "prioridad": 79
+   "prioridad": 76
   },
   {
    "id": "op-b51e6e3c6318",
@@ -1733,7 +1732,7 @@
    "resumen": "Inauguran nueva sede del Registro Civil de Baja California Sur",
    "bono": 8,
    "enriquecido": true,
-   "prioridad": 76
+   "prioridad": 73
   },
   {
    "id": "op-73c711023b77",
@@ -1750,7 +1749,7 @@
    "resumen": "Emblemática Escuela Secundaria SNTE 1 de Los Mochis inaugura oficinas administrativas",
    "bono": 8,
    "enriquecido": true,
-   "prioridad": 73
+   "prioridad": 70
   },
   {
    "id": "op-bd9e74c73a6b",
@@ -1767,24 +1766,7 @@
    "resumen": "Etron invierte 396 mdp en expansión de su planta en Nuevo León",
    "bono": 8,
    "enriquecido": true,
-   "prioridad": 69
-  },
-  {
-   "id": "op-ad70abe79b5b",
-   "empresa": "",
-   "titulo": "Coahuila construirá 16 nuevas preparatorias con inversión de 330 mdp",
-   "estado": "Coahuila",
-   "ciudad": "",
-   "tipo": "Escuela",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Permiso de construcción",
-   "fuente": "eltiempomx.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXgxMlhaS1hkRG1NY25PZlQzTXl5TUJXQlo1bGdzN1ZzMXltSS1KcFc4SENhYnVrM0JkYktXRHdpdnlsUmNFNnQ3Rl9qeW5OTEZQdTRDeXlhM1dtdWE4YmozbXpuYUNrSGltU0VKZjl1XzJKSjJyaHBXck4xcEljM2RfcmFhaHVOMklWRW96UlpCRkpfOF9BS2dKbGZnMHl6OU9vcThKUy1ncklsZmfSAaIBQVVfeXFMTjBZQXVEejJmdXkxNlRsa2xkVnNLdTd1THAwMDdtSjZEeDlPcXViZWROZU9VZE9TRXFSSmZURDhuV1NPODRydS1mYWFlbVVJSnUxQzIwblJlZEVGcnRaa0xLNjJHdEtKUk82ckh2cGxncC1WdGU2eHZieGFKeldyUEozTlRhVzhDbGpBcHBmdENGR3FSN1NXWmdqbGFIUEpnTEZR?oc=5",
-   "fecha": "2026-12-18T01:58:24+00:00",
-   "resumen": "Coahuila construirá 16 nuevas preparatorias con inversión de 330 mdp",
-   "bono": 5,
-   "enriquecido": true,
-   "prioridad": 65
+   "prioridad": 66
   },
   {
    "id": "op-fce0af1ef571",
@@ -1804,6 +1786,57 @@
    "prioridad": 65
   },
   {
+   "id": "op-ad24bee882ec",
+   "empresa": "",
+   "titulo": "Se graduó en la Universidad Autónoma de Nuevo León y hoy lídera una de las empresas que acordó una millonaria inversión junto a Claudia Sheinbaum",
+   "estado": "Nuevo León",
+   "ciudad": "",
+   "tipo": "Escuela",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Nearshoring / inversión",
+   "fuente": "Ambito",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcGhpM3Y1Q05vSHFreDczR0RTaWxaR3JjQkI4WEVsWDFiSktWSXFvb21zeEJrVTBPdjhnYkh5cFl1UU1SeHFPNlllWVZvS1czSXBJQjRrSG5tQm52eDlMTURPLXFsd3hramdnemYzWFdWNHBiSmVBdnlrdlFYTTY0U3dwWHFaN19wZzFuV2FpRHBSTUt1MkxVMXFzQ2cwdnU1anBvYnNLZS10SWVEN2NTMlNsczREemlBcmg2OGtGR2VvR2E2M3FtOWN3dEVENWdPeTFwcU5EQXd6aHJJVzBUaDEyZVB4M3FiVENqMGw4TEtfTXA2N0RaUVFnZ2NuX1JFYlRPWDlIMHJ1b3pvUHhF0gGUAkFVX3lxTE9JM2ZNbWNBeXFxdU53MEVCZTBnWHJaQWNMZ3JGckEtLWc4OS1VQlExd2pwcmxEWGVvZ2N2YU1KelZESDNqV1dMTjcxdHlXOE5URk1jQW5EbS01b056OWVwLUQ1eW1XYnZDOFJ1Tm5Xd0tMdWRIakE1Z1ZsS0Z2dy1uZ0g5WjFfcE5OZ3dyRUc0dEM1ekpjWVg5QURMYVZudGtpM2prelNUMHNRUGQyU0FkQkZfdnowYTc3Zkllc2Q0bzJNZnc5T3pHVHM1NGFWajdDZUJCYlZNRW5GNmg2TEtQc0szLUNUMUtKVkJZN1JwbEVCSkMxNnZadzFfTElobDBVUFRyR2ViTFdvbDJGcDg3RHlSNg?oc=5",
+   "fecha": "2026-12-19T20:00:00+00:00",
+   "resumen": "Se graduó en la Universidad Autónoma de Nuevo León y hoy lídera una de las empresas que acordó una millonaria inversión junto a Claudia Sheinbaum",
+   "bono": 3,
+   "enriquecido": true,
+   "prioridad": 64
+  },
+  {
+   "id": "op-1a2ff636a743",
+   "empresa": "",
+   "titulo": "Arranca construcción de planta desaladora en Baja California",
+   "estado": "Baja California",
+   "ciudad": "",
+   "tipo": "Industrial",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Permiso de construcción",
+   "fuente": "Acrópolis Multimedios",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcU5ubTI1NGk3MXBIS2ROVmY4OS1ZUko2R0QzaEV2UlJwcFBjX0hkSnVNdXNoMFZrekdzbXlaUjR5cDQyVDN1dFFQRFJnVk5fTUpFZVNVNjhnZ2o2R2lBd0tTeEJwTHI4QzQ2c0o3WjA2ZWkyNjR4dklvT3JnRFltQjBwS094d1RNZkpKdzVoUUdqS2w2c2N0RA?oc=5",
+   "fecha": "2026-12-19T17:47:42+00:00",
+   "resumen": "Arranca construcción de planta desaladora en Baja California",
+   "bono": 0,
+   "enriquecido": true,
+   "prioridad": 63
+  },
+  {
+   "id": "op-ad70abe79b5b",
+   "empresa": "",
+   "titulo": "Coahuila construirá 16 nuevas preparatorias con inversión de 330 mdp",
+   "estado": "Coahuila",
+   "ciudad": "",
+   "tipo": "Escuela",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Permiso de construcción",
+   "fuente": "eltiempomx.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXgxMlhaS1hkRG1NY25PZlQzTXl5TUJXQlo1bGdzN1ZzMXltSS1KcFc4SENhYnVrM0JkYktXRHdpdnlsUmNFNnQ3Rl9qeW5OTEZQdTRDeXlhM1dtdWE4YmozbXpuYUNrSGltU0VKZjl1XzJKSjJyaHBXck4xcEljM2RfcmFhaHVOMklWRW96UlpCRkpfOF9BS2dKbGZnMHl6OU9vcThKUy1ncklsZmfSAaIBQVVfeXFMTjBZQXVEejJmdXkxNlRsa2xkVnNLdTd1THAwMDdtSjZEeDlPcXViZWROZU9VZE9TRXFSSmZURDhuV1NPODRydS1mYWFlbVVJSnUxQzIwblJlZEVGcnRaa0xLNjJHdEtKUk82ckh2cGxncC1WdGU2eHZieGFKeldyUEozTlRhVzhDbGpBcHBmdENGR3FSN1NXWmdqbGFIUEpnTEZR?oc=5",
+   "fecha": "2026-12-18T01:58:24+00:00",
+   "resumen": "Coahuila construirá 16 nuevas preparatorias con inversión de 330 mdp",
+   "bono": 5,
+   "enriquecido": true,
+   "prioridad": 62
+  },
+  {
    "id": "op-975d1c18a45c",
    "empresa": "",
    "titulo": "México: Hyatt inaugura en Los Cabos su primer hotel de la marca Grand Hyatt con resort todo incluido de lujo",
@@ -1818,7 +1851,7 @@
    "resumen": "México: Hyatt inaugura en Los Cabos su primer hotel de la marca Grand Hyatt con resort todo incluido de lujo",
    "bono": 0,
    "enriquecido": true,
-   "prioridad": 63
+   "prioridad": 60
   },
   {
    "id": "op-5b69c39ef113",
@@ -1835,58 +1868,7 @@
    "resumen": "ATI inaugura planta aeroespacial de 80 millones de dólares en Chihuahua; generará 325 empleos especializados",
    "bono": 5,
    "enriquecido": true,
-   "prioridad": 63
-  },
-  {
-   "id": "op-83c32566a7d3",
-   "empresa": "EVCO Plastics",
-   "titulo": "EVCO Plastics invierte 6 millones de dólares en nueva planta de ensamble y manufactura por contrato en Guadalupe, Nuevo León",
-   "estado": "Nuevo León",
-   "ciudad": "",
-   "tipo": "Industrial",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Nearshoring / inversión",
-   "fuente": "Tu Interfaz de Negocios",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNWEzY1VyWFRqY1k2LXB0eUtQeHphRDhFYUxBM21pblhMTFFaal9vbjNSak5rUnpIYUxRdVpLS0p4bTRrbWFBMHZhMGZ5NHFpTDl5MVJEak1qaTk1T3h3ckt2bnc3eG9sU2ZYWS05cGRodHNoZFlFRzlfT29KSW5kYl9DamZtQWVfRFRwMFVBcWp0d1g1TmlXbHZJLTFkOXhWamZvd2VwRnBCRVB3WW14aVdnWGtVd2U2VTFvb1NHV1djbFA5aTRfSnB4ZWU3eGJuQ3JEeFYwa1IzU3dlNlhMWnlQelpZU05VREQ2R2t0M1BrRXIxMUE?oc=5",
-   "fecha": "2026-12-15T22:23:53+00:00",
-   "resumen": "EVCO Plastics invierte 6 millones de dólares en nueva planta de ensamble y manufactura por contrato en Guadalupe, Nuevo León",
-   "bono": 8,
-   "enriquecido": true,
-   "prioridad": 63
-  },
-  {
-   "id": "op-749e55c11f5c",
-   "empresa": "Proman GPO",
-   "titulo": "Topolobampo, entre el impulso industrial y el reto de dar certidumbre a las inversiones: la planta de fertilizantes de Proman GPO",
-   "estado": "Sinaloa",
-   "ciudad": "Los Mochis",
-   "tipo": "Industrial",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Nearshoring / inversión",
-   "fuente": "Por los pasillos",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSnBOY1MzaUtqdE1HRWpfUzg5VmNnbHpPeFVRS1Nxck81bENSOFk2VU9WekJKOWljQ2ducjFibDJ2VGp0RTZ5UVJzMEdUTWVyeURocGpobkV6N0FqQ3kyMDZsZzdHbDRfZ0RHX3FGVHJfa1pRZEtXaXVBblVsbmlVZldsOWxZTDJ5UkRSeG0zc1FzaDQzbkd2S2FKbUxVUk4wV0U4RVR1ZVI2N19YRTViUmhwVlNoUkJpaHA4UFMzR1ZpSXROMU5hZXdfR250VGM2aGJHMG40UXNzcHBkV2Z6Rko3MEtyZU1IOXVEc0JLSQ?oc=5",
-   "fecha": "2026-12-18T18:25:58+00:00",
-   "resumen": "Topolobampo, entre el impulso industrial y el reto de dar certidumbre a las inversiones: la planta de fertilizantes de Proman GPO",
-   "bono": 0,
-   "enriquecido": true,
-   "prioridad": 61
-  },
-  {
-   "id": "op-43655803f672",
-   "empresa": "Industria",
-   "titulo": "Industria del plástico en Nuevo León suma nueva planta: ¿de cuánto es la inversión?",
-   "estado": "Nuevo León",
-   "ciudad": "",
-   "tipo": "Industrial",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Nearshoring / inversión",
-   "fuente": "Líder Empresarial",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnN3OUhDcnBCNi1ITDhoaTlLZHV5aUI1MDNkbDVxN2FfN01YQ3hPZzYwdVgxMmxiRkZZYlRkM09PYllMTlBRNk9TZkRnSThtcDBScER6MlpJWThTMVQ3WlRmTlhxbHhsOUt0TFgtNmNDSDNfWW5Oa3dJdkFRREdVVjJ1em9zdmxtTE1VajFqWEhnbkNJaDdaMnEyUmlzcmtSaFdVTTBRMTJILVJsRDRnakVyYVo?oc=5",
-   "fecha": "2026-12-18T00:09:46+00:00",
-   "resumen": "Industria del plástico en Nuevo León suma nueva planta: ¿de cuánto es la inversión?",
-   "bono": 3,
-   "enriquecido": true,
-   "prioridad": 61
+   "prioridad": 60
   },
   {
    "id": "op-27747a43ea67",
@@ -1906,6 +1888,57 @@
    "prioridad": 60
   },
   {
+   "id": "op-83c32566a7d3",
+   "empresa": "EVCO Plastics",
+   "titulo": "EVCO Plastics invierte 6 millones de dólares en nueva planta de ensamble y manufactura por contrato en Guadalupe, Nuevo León",
+   "estado": "Nuevo León",
+   "ciudad": "",
+   "tipo": "Industrial",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Nearshoring / inversión",
+   "fuente": "Tu Interfaz de Negocios",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNWEzY1VyWFRqY1k2LXB0eUtQeHphRDhFYUxBM21pblhMTFFaal9vbjNSak5rUnpIYUxRdVpLS0p4bTRrbWFBMHZhMGZ5NHFpTDl5MVJEak1qaTk1T3h3ckt2bnc3eG9sU2ZYWS05cGRodHNoZFlFRzlfT29KSW5kYl9DamZtQWVfRFRwMFVBcWp0d1g1TmlXbHZJLTFkOXhWamZvd2VwRnBCRVB3WW14aVdnWGtVd2U2VTFvb1NHV1djbFA5aTRfSnB4ZWU3eGJuQ3JEeFYwa1IzU3dlNlhMWnlQelpZU05VREQ2R2t0M1BrRXIxMUE?oc=5",
+   "fecha": "2026-12-15T22:23:53+00:00",
+   "resumen": "EVCO Plastics invierte 6 millones de dólares en nueva planta de ensamble y manufactura por contrato en Guadalupe, Nuevo León",
+   "bono": 8,
+   "enriquecido": true,
+   "prioridad": 60
+  },
+  {
+   "id": "op-749e55c11f5c",
+   "empresa": "Proman GPO",
+   "titulo": "Topolobampo, entre el impulso industrial y el reto de dar certidumbre a las inversiones: la planta de fertilizantes de Proman GPO",
+   "estado": "Sinaloa",
+   "ciudad": "Los Mochis",
+   "tipo": "Industrial",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Nearshoring / inversión",
+   "fuente": "Por los pasillos",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSnBOY1MzaUtqdE1HRWpfUzg5VmNnbHpPeFVRS1Nxck81bENSOFk2VU9WekJKOWljQ2ducjFibDJ2VGp0RTZ5UVJzMEdUTWVyeURocGpobkV6N0FqQ3kyMDZsZzdHbDRfZ0RHX3FGVHJfa1pRZEtXaXVBblVsbmlVZldsOWxZTDJ5UkRSeG0zc1FzaDQzbkd2S2FKbUxVUk4wV0U4RVR1ZVI2N19YRTViUmhwVlNoUkJpaHA4UFMzR1ZpSXROMU5hZXdfR250VGM2aGJHMG40UXNzcHBkV2Z6Rko3MEtyZU1IOXVEc0JLSQ?oc=5",
+   "fecha": "2026-12-18T18:25:58+00:00",
+   "resumen": "Topolobampo, entre el impulso industrial y el reto de dar certidumbre a las inversiones: la planta de fertilizantes de Proman GPO",
+   "bono": 0,
+   "enriquecido": true,
+   "prioridad": 58
+  },
+  {
+   "id": "op-43655803f672",
+   "empresa": "Industria",
+   "titulo": "Industria del plástico en Nuevo León suma nueva planta: ¿de cuánto es la inversión?",
+   "estado": "Nuevo León",
+   "ciudad": "",
+   "tipo": "Industrial",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Nearshoring / inversión",
+   "fuente": "Líder Empresarial",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnN3OUhDcnBCNi1ITDhoaTlLZHV5aUI1MDNkbDVxN2FfN01YQ3hPZzYwdVgxMmxiRkZZYlRkM09PYllMTlBRNk9TZkRnSThtcDBScER6MlpJWThTMVQ3WlRmTlhxbHhsOUt0TFgtNmNDSDNfWW5Oa3dJdkFRREdVVjJ1em9zdmxtTE1VajFqWEhnbkNJaDdaMnEyUmlzcmtSaFdVTTBRMTJILVJsRDRnakVyYVo?oc=5",
+   "fecha": "2026-12-18T00:09:46+00:00",
+   "resumen": "Industria del plástico en Nuevo León suma nueva planta: ¿de cuánto es la inversión?",
+   "bono": 3,
+   "enriquecido": true,
+   "prioridad": 58
+  },
+  {
    "id": "op-bba93d1869a7",
    "empresa": "",
    "titulo": "Con una inversión de 260 mdp, modernizan la planta «La Nopalera» en #Tecate, #BC.",
@@ -1919,57 +1952,6 @@
    "fecha": "2026-12-16T16:33:14+00:00",
    "resumen": "Con una inversión de 260 mdp, modernizan la planta «La Nopalera» en #Tecate, #BC.",
    "bono": 5,
-   "enriquecido": true,
-   "prioridad": 60
-  },
-  {
-   "id": "op-a73e23a93c4c",
-   "empresa": "San Luis Río",
-   "titulo": "Nueva planta eléctrica de San Luis Río Colorado iniciará pruebas en enero de 2027",
-   "estado": "Sonora",
-   "ciudad": "San Luis Río Colorado",
-   "tipo": "Industrial",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Nearshoring / inversión",
-   "fuente": "El Sol de México",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWjNwUXk0Zk5zVndIWVZLLWplOFhYTHJCYVlXWXBTeXlPWGhGUTVlQnJKcUtpVnRIeVRfYzBBUi1fdzNJcngzUVNPU3BFNmRLVjZITGhiaDY1aHVJZmFOczEzLUZETzMtX0YwSkEzaEt3NVhzb2pUZkR5azRKekVlVFNTdjVjeU5uT2dkc01XRVh6SW1JUUNndHFmMHJyZWdtZGkxX1RIZ1drNW1RUmFSZzZ0VkxHM2FoN1ZuOFk4UGtWQWJVbWc2WnQxSmljcFRIeDNhOW45VU1ka0NBRmJJ?oc=5",
-   "fecha": "2026-12-18T01:22:12+00:00",
-   "resumen": "Nueva planta eléctrica de San Luis Río Colorado iniciará pruebas en enero de 2027",
-   "bono": 0,
-   "enriquecido": true,
-   "prioridad": 58
-  },
-  {
-   "id": "op-7148ddc060be",
-   "empresa": "",
-   "titulo": "Topolobampo busca certidumbre para atraer inversiones; Coparmex ve avance de planta de fertilizantes",
-   "estado": "Sinaloa",
-   "ciudad": "Los Mochis",
-   "tipo": "Industrial",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Nearshoring / inversión",
-   "fuente": "Línea Directa Portal",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVWZBVEotaGNDSmpLNHZVUjVrSXFUMXQ3MHpINE92dnROaWdrbTZ5Wm95Rk1fVHBubDhmbGhqeGNhTEdBMHowNVdGT21HdnhqWUlIcFB1XzJoOGJPeEpOODBFSmg1dFFlU1JOMk8xMWVrUFUyQlNsTFpZM0hZWUx3VXp4NGhtWVNaMGJDMFA0X0dDOGw0YlQxR1FfeElHZmsybjRrTDhha0t2aWhHOTlCMmJKb2ZpNnFhcllZV3VXdGNkZE9mUGxTdVZBYV9NU0lfcS1WTkRtQm1mWXJ3cmJZR2N2bm5KdTNxSS1ENmcyRQ?oc=5",
-   "fecha": "2026-12-17T19:13:02+00:00",
-   "resumen": "Topolobampo busca certidumbre para atraer inversiones; Coparmex ve avance de planta de fertilizantes",
-   "bono": 0,
-   "enriquecido": true,
-   "prioridad": 58
-  },
-  {
-   "id": "op-cec43b5e0cac",
-   "empresa": "",
-   "titulo": "Arranca construcción de preparatoria en la colonia Valencia Destaca Javier Díaz que Manolo Jiménez es el mejor aliado de la educación en Saltillo El alcalde Javier Díaz destacó que el gobernador Manolo Jiménez Salinas es el mejor aliado de la educación en Saltillo y claro ejemplo de ello es el arranque de su programa Prepa Pa'Delante, que incluirá la construcción de 16 nuevas preparatorias en todo el estado. En Saltillo arrancó la construcción de la preparatoria n°. 11 Margarita Maza, en la colonia Valencia, al poniente de la ciudad. “Esta obra forma parte del programa Prepa Pa'Delante de nuestro gobernador Manolo Jiménez y servirá de gran manera para que más jóvenes desarrollen su talento y construyan un mejor futuro. Con esta acción se confirma que con su visión y compromiso se sigue ampliando la oferta educativa de nivel medio superior”, dijo el presidente municipal. Javier Díaz mencionó que hoy Saltillo es la capital más segura de México y Coahuila el estado más seguro del pa",
-   "estado": "Coahuila",
-   "ciudad": "Saltillo",
-   "tipo": "Escuela",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Permiso de construcción",
-   "fuente": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Nb1ZjMXlTcVJkNldvNEZsaTNvMWZ1aHNseXYxZF9fQXYzZzkzcDFGbmNOUTQyUDI3VjlOVENuNjZ5dTVSR0VOVDYtN25KcHZ4OHZMdjc1dU1EQVlSNXlkSXA1eHJ5Zzh2RnhKampORzlfTTZsN3lxUw?oc=5",
-   "fecha": "2026-12-15T23:25:05+00:00",
-   "resumen": "Arranca construcción de preparatoria en la colonia Valencia Destaca Javier Díaz que Manolo Jiménez es el mejor aliado de la educación en Saltillo El alcalde Javier Díaz destacó que el gobernador Manolo Jiménez Salinas es el mejor aliado de la educación en Saltillo y claro ejemplo de ello es el arranque de su programa Prepa Pa'Delante, que incluirá la construcción de 16 nuevas preparatorias en todo el estado. En Saltillo arrancó la construcción de la preparatoria n°. 11 Margarita Maza, en la colonia Valencia, al poniente de la ciudad. “Esta obra forma parte del programa Prepa Pa'Delante de nuestro gobernador Manolo Jiménez y servirá de gran manera para que más jóvenes desarrollen su talento y construyan un mejor futuro. Con esta acción se confirma que con su visión y compromiso se sigue ampliando la oferta educativa de nivel medio superior”, dijo el presidente municipal. Javier Díaz mencionó que hoy Saltillo es la capital más segura de México y Coahuila el estado más seguro del pa",
-   "bono": 0,
    "enriquecido": true,
    "prioridad": 57
   },
@@ -1987,23 +1969,6 @@
    "fecha": "2026-12-14T07:07:30+00:00",
    "resumen": "“Playa Miramar es el bastión de Tamaulipas”: esperan más hoteles e inversiones en 2027",
    "bono": 0,
-   "enriquecido": true,
-   "prioridad": 57
-  },
-  {
-   "id": "op-adc6568cbe26",
-   "empresa": "Equipa DIF",
-   "titulo": "Equipa DIF estatal cocinas de 133 escuelas de Coahuila con inversión de 6 mdp",
-   "estado": "Coahuila",
-   "ciudad": "",
-   "tipo": "Escuela",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Nearshoring / inversión",
-   "fuente": "vanguardia.com.mx",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVgxVmpib09zVGE5X21BcXZfcFptd3VKYWxmSVBldUFTbHNUOGJBUVlKTWNZMGJLc3ZXVl9wLVMxZ2t0VUJSaXE4YVdELWd4M1pmQUpQZzRKRHZPUlNWb2hSTTNPb2VTVjd1UUp4NGM1TkpaakpQTUI1b21TR3dFV0pVemxRZVN5cnpqY3dvZFhpX1BPbU5tTnFhSzVlZ241cWlwQXBkZzk5RTNkWEc5dHhSZS1ZeUZGYWxrX0pVV0g?oc=5",
-   "fecha": "2026-12-12T21:53:48+00:00",
-   "resumen": "Equipa DIF estatal cocinas de 133 escuelas de Coahuila con inversión de 6 mdp",
-   "bono": 5,
    "enriquecido": true,
    "prioridad": 57
   },
@@ -2042,55 +2007,55 @@
    "prioridad": 57
   },
   {
-   "id": "op-2870c876e069",
-   "empresa": "Talento",
-   "titulo": "Talento y comunidad: la visión del nuevo director de campus Saltillo",
+   "id": "op-3903b82bb289",
+   "empresa": "San Luis Río",
+   "titulo": "Nueva planta eléctrica de San Luis Río Colorado iniciará pruebas en enero de 2027 - Tribuna de San Luis",
+   "estado": "Sonora",
+   "ciudad": "San Luis Río Colorado",
+   "tipo": "Industrial",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Nearshoring / inversión",
+   "fuente": "El Sol de México",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSGE4WXBxREpRdVppanVMV2U5UUJobndyOXhYRUNIZ0prWWlVRERUZGJYU1ZtV2NPT0Z0SjdxbHo3XzlKYkdPMnNGRk9DS3ZOSl9BMEFfM2taS2pQTW84b3NTdWJHdzVZUV95bXZaZHFlR2Rfc3IzT3JXdDdsNWtlU1o5TVlqQTBPeVp0c1BJMlY1Qy1uSkVoRjRlMDlUcl8tTjdsemFPa2JnU0wtMndSM29CZHRoS2s3YUp5T0hXbUtWZDhMdHpMaWhvYWw?oc=5",
+   "fecha": "2026-12-18T01:22:12+00:00",
+   "resumen": "Nueva planta eléctrica de San Luis Río Colorado iniciará pruebas en enero de 2027 - Tribuna de San Luis",
+   "bono": 0,
+   "enriquecido": true,
+   "prioridad": 55
+  },
+  {
+   "id": "op-7148ddc060be",
+   "empresa": "",
+   "titulo": "Topolobampo busca certidumbre para atraer inversiones; Coparmex ve avance de planta de fertilizantes",
+   "estado": "Sinaloa",
+   "ciudad": "Los Mochis",
+   "tipo": "Industrial",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Nearshoring / inversión",
+   "fuente": "Línea Directa Portal",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVWZBVEotaGNDSmpLNHZVUjVrSXFUMXQ3MHpINE92dnROaWdrbTZ5Wm95Rk1fVHBubDhmbGhqeGNhTEdBMHowNVdGT21HdnhqWUlIcFB1XzJoOGJPeEpOODBFSmg1dFFlU1JOMk8xMWVrUFUyQlNsTFpZM0hZWUx3VXp4NGhtWVNaMGJDMFA0X0dDOGw0YlQxR1FfeElHZmsybjRrTDhha0t2aWhHOTlCMmJKb2ZpNnFhcllZV3VXdGNkZE9mUGxTdVZBYV9NU0lfcS1WTkRtQm1mWXJ3cmJZR2N2bm5KdTNxSS1ENmcyRQ?oc=5",
+   "fecha": "2026-12-17T19:13:02+00:00",
+   "resumen": "Topolobampo busca certidumbre para atraer inversiones; Coparmex ve avance de planta de fertilizantes",
+   "bono": 0,
+   "enriquecido": true,
+   "prioridad": 55
+  },
+  {
+   "id": "op-e9aea340a562",
+   "empresa": "",
+   "titulo": "Arranca construcción de preparatoria en la colonia Valencia Destaca Javier Díaz que Manolo Jiménez es el mejor aliado de la educación en Saltillo El alcalde Javier Díaz destacó que el gobernador Manolo Jiménez Salinas es el mejor aliado de la educación en Saltillo y claro ejemplo de ello es el arranque de su programa Prepa Pa'Delante, que incluirá la construcción de 16 nuevas preparatorias en todo el estado. En Saltillo arrancó la construcción de la preparatoria n°. 11 Margarita Maza, en la colonia Valencia, al poniente de la ciudad. “Esta obra forma parte del programa Prepa Pa'Delante de nuestro gobernador Manolo Jiménez y servirá de gran manera para que más jóvenes desarrollen su talento y construyan un mejor futuro. Con esta acción se confirma que con su visión y compromiso se sigue ampliando la oferta educativa de nivel medio superior”, dijo el presidente municipal. Javier Díaz mencionó que hoy Saltillo es la capital más segura de México y Coahuila el estado más seguro del pa",
    "estado": "Coahuila",
    "ciudad": "Saltillo",
    "tipo": "Escuela",
    "origen": "Ya en el norte y se expande",
-   "senal": "Cambio de directivos",
-   "fuente": "Tecnológico de Monterrey",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUzJHN0p5eFMycEJod3hNb2g1eEFiMGhwR2FpUEI5d1RGaUpfeFhKUEdfWlFwTk5iYlhKb0s2WUIwdDA2ODR3RnNNaFRsZ0hVbE84T3B0QkhLekhlN21MYnZrNk5DZXlmTldyaG5fNG1jSk9JeERtLUt2dEFNNFg3U0ZUclE3VTRXZ09lVzZjRVZPVUlzdVBLUGhreURQTXJyeUtKcDlTU012RWdFWkxMTk9KVE15YmhkeW9CQVhNTFI?oc=5",
-   "fecha": "2026-12-18T18:08:36+00:00",
-   "resumen": "Talento y comunidad: la visión del nuevo director de campus Saltillo",
+   "senal": "Permiso de construcción",
+   "fuente": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSDN0RF9yRERPbktWZ0M2ZXdvOW9maXRoeUltQTY4ZzlTSndpMktNVWpjeVpLeEtCMTh0UHZyNmM0bUFVUkZKVDc3aTdIaGJpT2JPaGs2TXhRZklBSUtWZEJMMWNlLVQzU2poRVFyRVJITzNWVWpjNHRpTVh1MllzVy1kS2x1bTdWaXUxcjk4NDRReWVHSFdOeG44cV9BQ1VrUnkzcWNlUmg0dG9HNFhMUDcxOHRvcnl4N0h3UExSS3dtOEgtcDU4ZW1QTV9JRktMZEhZcGdyZVdCXzNxWmNlX25JQ2ktYnJmTDF0bzAzaw?oc=5",
+   "fecha": "2026-12-15T23:25:05+00:00",
+   "resumen": "Arranca construcción de preparatoria en la colonia Valencia Destaca Javier Díaz que Manolo Jiménez es el mejor aliado de la educación en Saltillo El alcalde Javier Díaz destacó que el gobernador Manolo Jiménez Salinas es el mejor aliado de la educación en Saltillo y claro ejemplo de ello es el arranque de su programa Prepa Pa'Delante, que incluirá la construcción de 16 nuevas preparatorias en todo el estado. En Saltillo arrancó la construcción de la preparatoria n°. 11 Margarita Maza, en la colonia Valencia, al poniente de la ciudad. “Esta obra forma parte del programa Prepa Pa'Delante de nuestro gobernador Manolo Jiménez y servirá de gran manera para que más jóvenes desarrollen su talento y construyan un mejor futuro. Con esta acción se confirma que con su visión y compromiso se sigue ampliando la oferta educativa de nivel medio superior”, dijo el presidente municipal. Javier Díaz mencionó que hoy Saltillo es la capital más segura de México y Coahuila el estado más seguro del pa",
    "bono": 0,
    "enriquecido": true,
-   "prioridad": 55
-  },
-  {
-   "id": "op-62d54626510e",
-   "empresa": "Cuándo",
-   "titulo": "¿Cuándo abrirá el campus de la Universidad Rosario Castellanos en Zacatecas?",
-   "estado": "Zacatecas",
-   "ciudad": "",
-   "tipo": "Escuela",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Nearshoring / inversión",
-   "fuente": "El Sol de México",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZVgySTJSZjY5aENtR3V2cExRbWdtejU5MUVFamF5NFBrYlhnczRuNGsxNUNhN1UwNGl3bF9fWmdLQmRhcllrYkI2aE9KZ0xxdll0ajh5OHNRX3oydzlIVEtXdlc4VVpXYUo4NEhrNjczMzUtT3ZleDNJTEp6SVV1RnhhdjhCVjlLSjZGeFAtZTdLWVRrUVhKTk1lSTZ0WWhtOG5jbVQ5SUk4SklBaHhyNUMtcjRSMDdIZHdndE1vcmM2OGs?oc=5",
-   "fecha": "2026-12-16T01:03:55+00:00",
-   "resumen": "¿Cuándo abrirá el campus de la Universidad Rosario Castellanos en Zacatecas?",
-   "bono": 0,
-   "enriquecido": true,
-   "prioridad": 55
-  },
-  {
-   "id": "op-9b87e399f0cc",
-   "empresa": "Destaca Riquelme",
-   "titulo": "Destaca Riquelme participación ciudadana en ampliación de la Escuela de Música de Coahuila",
-   "estado": "Coahuila",
-   "ciudad": "",
-   "tipo": "Escuela",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Nearshoring / inversión",
-   "fuente": "Periódico Zócalo",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVDJuakFrdk1DbVhpYlMzbmh3MktZSmk2U0t6QlBWTkNTb3l0aV9oMDlZbm91OGlLbzZHZmo4eUhWc0RtWHNYQmxqd2FxMUM2V0lNdlRVeXpmQmRybUhYXzZjVGFjWDJtaTBJUGpucW9xSGpCVVBhMlh2WENrMndiV21oajJhNXpEMnNNS0NkZXJzWDdfS21MWHNKTGt1Y3dRRnItZzBOMV9wUmlyaEpfV0REeEpERGhj?oc=5",
-   "fecha": "2026-12-15T16:57:03+00:00",
-   "resumen": "Destaca Riquelme participación ciudadana en ampliación de la Escuela de Música de Coahuila",
-   "bono": 0,
-   "enriquecido": true,
-   "prioridad": 55
+   "prioridad": 54
   },
   {
    "id": "op-34e3d1d0e533",
@@ -2106,6 +2071,23 @@
    "fecha": "2026-12-13T17:24:02+00:00",
    "resumen": "Semarnat Inicia Construcción de Planta Desaladora para Abastecer Agua a 59 Mil Personas en Baja California",
    "bono": 0,
+   "enriquecido": true,
+   "prioridad": 54
+  },
+  {
+   "id": "op-adc6568cbe26",
+   "empresa": "Equipa DIF",
+   "titulo": "Equipa DIF estatal cocinas de 133 escuelas de Coahuila con inversión de 6 mdp",
+   "estado": "Coahuila",
+   "ciudad": "",
+   "tipo": "Escuela",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Nearshoring / inversión",
+   "fuente": "vanguardia.com.mx",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVgxVmpib09zVGE5X21BcXZfcFptd3VKYWxmSVBldUFTbHNUOGJBUVlKTWNZMGJLc3ZXVl9wLVMxZ2t0VUJSaXE4YVdELWd4M1pmQUpQZzRKRHZPUlNWb2hSTTNPb2VTVjd1UUp4NGM1TkpaakpQTUI1b21TR3dFV0pVemxRZVN5cnpqY3dvZFhpX1BPbU5tTnFhSzVlZ241cWlwQXBkZzk5RTNkWEc5dHhSZS1ZeUZGYWxrX0pVV0g?oc=5",
+   "fecha": "2026-12-12T21:53:48+00:00",
+   "resumen": "Equipa DIF estatal cocinas de 133 escuelas de Coahuila con inversión de 6 mdp",
+   "bono": 5,
    "enriquecido": true,
    "prioridad": 54
   },
@@ -2159,6 +2141,57 @@
    "bono": 5,
    "enriquecido": true,
    "prioridad": 54
+  },
+  {
+   "id": "op-2870c876e069",
+   "empresa": "Talento",
+   "titulo": "Talento y comunidad: la visión del nuevo director de campus Saltillo",
+   "estado": "Coahuila",
+   "ciudad": "Saltillo",
+   "tipo": "Escuela",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Cambio de directivos",
+   "fuente": "Tecnológico de Monterrey",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUzJHN0p5eFMycEJod3hNb2g1eEFiMGhwR2FpUEI5d1RGaUpfeFhKUEdfWlFwTk5iYlhKb0s2WUIwdDA2ODR3RnNNaFRsZ0hVbE84T3B0QkhLekhlN21MYnZrNk5DZXlmTldyaG5fNG1jSk9JeERtLUt2dEFNNFg3U0ZUclE3VTRXZ09lVzZjRVZPVUlzdVBLUGhreURQTXJyeUtKcDlTU012RWdFWkxMTk9KVE15YmhkeW9CQVhNTFI?oc=5",
+   "fecha": "2026-12-18T18:08:36+00:00",
+   "resumen": "Talento y comunidad: la visión del nuevo director de campus Saltillo",
+   "bono": 0,
+   "enriquecido": true,
+   "prioridad": 52
+  },
+  {
+   "id": "op-62d54626510e",
+   "empresa": "Cuándo",
+   "titulo": "¿Cuándo abrirá el campus de la Universidad Rosario Castellanos en Zacatecas?",
+   "estado": "Zacatecas",
+   "ciudad": "",
+   "tipo": "Escuela",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Nearshoring / inversión",
+   "fuente": "El Sol de México",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZVgySTJSZjY5aENtR3V2cExRbWdtejU5MUVFamF5NFBrYlhnczRuNGsxNUNhN1UwNGl3bF9fWmdLQmRhcllrYkI2aE9KZ0xxdll0ajh5OHNRX3oydzlIVEtXdlc4VVpXYUo4NEhrNjczMzUtT3ZleDNJTEp6SVV1RnhhdjhCVjlLSjZGeFAtZTdLWVRrUVhKTk1lSTZ0WWhtOG5jbVQ5SUk4SklBaHhyNUMtcjRSMDdIZHdndE1vcmM2OGs?oc=5",
+   "fecha": "2026-12-16T01:03:55+00:00",
+   "resumen": "¿Cuándo abrirá el campus de la Universidad Rosario Castellanos en Zacatecas?",
+   "bono": 0,
+   "enriquecido": true,
+   "prioridad": 52
+  },
+  {
+   "id": "op-9b87e399f0cc",
+   "empresa": "Destaca Riquelme",
+   "titulo": "Destaca Riquelme participación ciudadana en ampliación de la Escuela de Música de Coahuila",
+   "estado": "Coahuila",
+   "ciudad": "",
+   "tipo": "Escuela",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Nearshoring / inversión",
+   "fuente": "Periódico Zócalo",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVDJuakFrdk1DbVhpYlMzbmh3MktZSmk2U0t6QlBWTkNTb3l0aV9oMDlZbm91OGlLbzZHZmo4eUhWc0RtWHNYQmxqd2FxMUM2V0lNdlRVeXpmQmRybUhYXzZjVGFjWDJtaTBJUGpucW9xSGpCVVBhMlh2WENrMndiV21oajJhNXpEMnNNS0NkZXJzWDdfS21MWHNKTGt1Y3dRRnItZzBOMV9wUmlyaEpfV0REeEpERGhj?oc=5",
+   "fecha": "2026-12-15T16:57:03+00:00",
+   "resumen": "Destaca Riquelme participación ciudadana en ampliación de la Escuela de Música de Coahuila",
+   "bono": 0,
+   "enriquecido": true,
+   "prioridad": 52
   },
   {
    "id": "op-da7fb6350a83",
@@ -2261,23 +2294,6 @@
    "bono": 5,
    "enriquecido": true,
    "prioridad": 51
-  },
-  {
-   "id": "op-e5b7048d8eea",
-   "empresa": "Coparmex",
-   "titulo": "Coparmex pide mantener en buenas condiciones el Parque Industrial de Ciudad Obregón para atraer empresas",
-   "estado": "Sonora",
-   "ciudad": "Ciudad Obregón",
-   "tipo": "Industrial",
-   "origen": "Ya en el norte y se expande",
-   "senal": "Parque industrial",
-   "fuente": "La Tribuna (México)",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNal9OeVMzLURYVjdrMHY2UGNXWkdmNjhCdEktcllQU0lpbk16MmhUUnZSTmlzY3BZVUtfNGU0VTJtQmJXUC1fRWxsMUdrY3BVZEdEU2xmY1B0U0VyaFNObjdZc05VTmotVUtLN0ItbHhwYW5iek9DQVVuYXkwTVdPX2xNdXVpTmM0ZDBUTzZQLUZnWDE1ZFNURm93MzdkRS0xbkV3RUlKY0xSTXBwWDFFRVFOMlRHdVM1Y0ZvQjBPQTJpN2xGQWZDa1k3WVY0Z2EwSWRGWGVhYnhyUDktWVNvNjVna1JRSi1y?oc=5",
-   "fecha": "2026-12-13T05:30:41+00:00",
-   "resumen": "Coparmex pide mantener en buenas condiciones el Parque Industrial de Ciudad Obregón para atraer empresas",
-   "bono": 0,
-   "enriquecido": true,
-   "prioridad": 49
   },
   {
    "id": "op-8d1a4c8d6a52",
@@ -2411,6 +2427,23 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTGVYc2d1MktzLVJlSnFQcTYtaWZSWXJiaE1TbGtDam5zODdJclZPTU9XSnZYeVlDdWNaRTRZWTl3c0lNUkpBTnhSbDhFR0VaN09pZ0FWQ1FkUjBCeE5feEJJZ3dDTjR4SVQzUUF6XzJVa0dYbVZia1k3a0l4TVFqdmVCQk1wLXZjNWwyQnFjaXM1UGZQV2hiS1RsMFYwM0JDamFkQ2pkMlk4SFJOU2ZpNlV4TWJ2T3c1blVsNm13Z09wV00xZWhpSXpDVUItUV9FTzBR?oc=5",
    "fecha": "2026-12-15T16:17:17+00:00",
    "resumen": "Carlo Humberto Alarcón Barragán es ya el nuevo director de la Escuela de Trabajo Social del Estado de Chihuahua",
+   "bono": 0,
+   "enriquecido": true,
+   "prioridad": 46
+  },
+  {
+   "id": "op-e5b7048d8eea",
+   "empresa": "Coparmex",
+   "titulo": "Coparmex pide mantener en buenas condiciones el Parque Industrial de Ciudad Obregón para atraer empresas",
+   "estado": "Sonora",
+   "ciudad": "Ciudad Obregón",
+   "tipo": "Industrial",
+   "origen": "Ya en el norte y se expande",
+   "senal": "Parque industrial",
+   "fuente": "La Tribuna (México)",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNal9OeVMzLURYVjdrMHY2UGNXWkdmNjhCdEktcllQU0lpbk16MmhUUnZSTmlzY3BZVUtfNGU0VTJtQmJXUC1fRWxsMUdrY3BVZEdEU2xmY1B0U0VyaFNObjdZc05VTmotVUtLN0ItbHhwYW5iek9DQVVuYXkwTVdPX2xNdXVpTmM0ZDBUTzZQLUZnWDE1ZFNURm93MzdkRS0xbkV3RUlKY0xSTXBwWDFFRVFOMlRHdVM1Y0ZvQjBPQTJpN2xGQWZDa1k3WVY0Z2EwSWRGWGVhYnhyUDktWVNvNjVna1JRSi1y?oc=5",
+   "fecha": "2026-12-13T05:30:41+00:00",
+   "resumen": "Coparmex pide mantener en buenas condiciones el Parque Industrial de Ciudad Obregón para atraer empresas",
    "bono": 0,
    "enriquecido": true,
    "prioridad": 46
